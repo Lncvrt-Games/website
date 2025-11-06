@@ -1,9 +1,5 @@
 'use client'
 
-import home from '@/assets/screenshots/triangles/home.png'
-import createdLevels from '@/assets/screenshots/triangles/created-levels.png'
-import createdLevelInfo from '@/assets/screenshots/triangles/created-level-info.png'
-import editor from '@/assets/screenshots/triangles/editor.png'
 import Image from 'next/image'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Navigation, Keyboard } from 'swiper/modules'
@@ -35,16 +31,40 @@ export default function TrianglesGameInfo () {
         className='screenshots-gallery mx-auto max-w-[960px] w-[calc(100vw-64px)]'
       >
         <SwiperSlide>
-          <Image src={home} width={960} height={540} alt='' />
+          <Image
+            src={'cdn-r2.lncvrt.xyz/games/screenshots/triangles/home.png'}
+            width={960}
+            height={540}
+            alt=''
+          />
         </SwiperSlide>
         <SwiperSlide>
-          <Image src={createdLevels} width={960} height={540} alt='' />
+          <Image
+            src={
+              'cdn-r2.lncvrt.xyz/games/screenshots/triangles/created-levels.png'
+            }
+            width={960}
+            height={540}
+            alt=''
+          />
         </SwiperSlide>
         <SwiperSlide>
-          <Image src={createdLevelInfo} width={960} height={540} alt='' />
+          <Image
+            src={
+              'cdn-r2.lncvrt.xyz/games/screenshots/triangles/created-level-info.png'
+            }
+            width={960}
+            height={540}
+            alt=''
+          />
         </SwiperSlide>
         <SwiperSlide>
-          <Image src={editor} width={960} height={540} alt='' />
+          <Image
+            src={'cdn-r2.lncvrt.xyz/games/screenshots/triangles/editor.png'}
+            width={960}
+            height={540}
+            alt=''
+          />
         </SwiperSlide>
       </Swiper>
       <p className='text-2xl mt-4 mb-1'>Downloads</p>
