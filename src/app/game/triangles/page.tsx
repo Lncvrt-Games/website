@@ -43,7 +43,7 @@ export default function TrianglesGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'cdn-r2.lncvrt.xyz/games/screenshots/triangles/created-levels.png'
+              'https://cdn-r2.lncvrt.xyz/games/screenshots/triangles/created-levels.png'
             }
             width={960}
             height={540}
@@ -53,7 +53,7 @@ export default function TrianglesGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'cdn-r2.lncvrt.xyz/games/screenshots/triangles/created-level-info.png'
+              'https://cdn-r2.lncvrt.xyz/games/screenshots/triangles/created-level-info.png'
             }
             width={960}
             height={540}

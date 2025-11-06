@@ -46,7 +46,7 @@ export default function BerryDashGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'cdn-r2.lncvrt.xyz/games/screenshots/berry-dash/mode-select.png'
+              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash/mode-select.png'
             }
             width={960}
             height={540}
@@ -86,7 +86,7 @@ export default function BerryDashGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'cdn-r2.lncvrt.xyz/games/screenshots/berry-dash/leaderboards.png'
+              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash/leaderboards.png'
             }
             width={960}
             height={540}
