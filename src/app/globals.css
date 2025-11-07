@@ -54,3 +54,7 @@ body {
 .home-button svg {
   @apply h-5 w-5;
 }
+
+p a {
+  @apply text-cyan-300 underline;
+}
