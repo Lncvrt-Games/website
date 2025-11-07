@@ -20,7 +20,7 @@ export default function BerryDashGameInfo () {
           <span className='material-symbols-outlined'>home</span>
         </Link>
       </div>
-      <p className='text-4xl'>Berry Dash with GUns</p>
+      <p className='text-4xl'>Berry Dash with Guns</p>
       <p>
         Berry Dash with Guns is well, as the name implies berry dash but with
         guns added.
