@@ -9,7 +9,7 @@ import Link from 'next/link'
 import { useEffect } from 'react'
 import { HomeButton } from '@/app/components/HomeButton'
 
-export default function BerryDashGameInfo () {
+export default function BerryDashWithGunsGameInfo () {
   useEffect(() => {
     document.title = 'Lncvrt Games - Berry Dash with Guns'
   }, [])
