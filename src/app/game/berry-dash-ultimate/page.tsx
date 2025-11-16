@@ -22,17 +22,17 @@ export default function BerryDashUltimateGameInfo () {
       <p className='text-2xl mt-4 mb-1'>Downloads</p>
       <div className='downloads'>
         <Link
-          href='https://archive.org/download/berry-dash-archive/Berry-Dash-Ultimate-1.1.0-android.apk'
+          href='https://archive.org/download/berry-dash-archive/Berry-Dash-Ultimate-1.1.1-android.apk'
           draggable={false}
         >
           Android
         </Link>
-        <Link
-          href='https://archive.org/download/berry-dash-archive/Berry-Dash-Ultimate-1.1.0-ios.ipa'
+        {/* <Link
+          href='https://archive.org/download/berry-dash-archive/Berry-Dash-Ultimate-1.1.1-ios.ipa'
           draggable={false}
         >
           iOS
-        </Link>
+        </Link> */}
         <Link href='/download' draggable={false}>
           Windows, macOS, or Linux
         </Link>
