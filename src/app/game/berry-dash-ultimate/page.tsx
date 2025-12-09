@@ -27,12 +27,12 @@ export default function BerryDashUltimateGameInfo () {
         >
           Android
         </Link>
-        {/* <Link
+        <Link
           href='https://archive.org/download/berry-dash-archive/Berry-Dash-Ultimate-1.2.0-ios.ipa'
           draggable={false}
         >
           iOS
-        </Link> */}
+        </Link>
         <Link href='/download' draggable={false}>
           Windows, macOS, or Linux
         </Link>
