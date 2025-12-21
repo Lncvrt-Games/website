@@ -28,7 +28,7 @@ export default function TrianglesGameInfo () {
         modules={[Keyboard, Navigation]}
         navigation
         keyboard={{ enabled: true }}
-        className='screenshots-gallery mx-auto max-w-[960px] w-[calc(100vw-64px)]'
+        className='screenshots-gallery mx-auto max-w-240 w-[calc(100vw-64px)]'
       >
         <SwiperSlide>
           <Image

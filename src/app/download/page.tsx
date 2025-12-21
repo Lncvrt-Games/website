@@ -16,40 +16,46 @@ export default function DownloadPage () {
       </p>
       <div className='downloads'>
         <Link
-          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.1-win-x64.msi'
+          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.2-win-x64.msi'
           draggable={false}
         >
           Windows (x64)
         </Link>
         <Link
-          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.1-win-arm64.msi'
+          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.2-win-arm64.msi'
           draggable={false}
         >
           Windows (arm64)
         </Link>
         <Link
-          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.1-macos-silicon.dmg'
+          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.2-macos-silicon.dmg'
           draggable={false}
         >
           macOS (apple silicon)
         </Link>
         <Link
-          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.1-macos-intel.dmg'
+          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.2-macos-intel.dmg'
           draggable={false}
         >
           macOS (intel)
         </Link>
         <Link
-          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.1-linux.deb'
+          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.2-linux.deb'
           draggable={false}
         >
           Linux (debian)
         </Link>
         <Link
-          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.1-linux.rpm'
+          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.2-linux.rpm'
           draggable={false}
         >
           Linux (rehl/fedora)
+        </Link>
+        <Link
+          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.2-linux.rpm'
+          draggable={false}
+        >
+          Linux (appimage/universal)
         </Link>
       </div>
       <p className='mt-2 text-center'>
