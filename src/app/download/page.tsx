@@ -52,10 +52,16 @@ export default function DownloadPage () {
           Linux (rehl/fedora)
         </Link>
         <Link
-          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.2-linux.rpm'
+          href='https://archive.org/download/lncvrt-games-launcher/Lncvrt-Games-Launcher-1.0.2-linux.AppImage'
           draggable={false}
         >
           Linux (appimage/universal)
+        </Link>
+        <Link
+          href='https://aur.archlinux.org/packages/lncvrt-games-launcher'
+          draggable={false}
+        >
+          Linux (aur/archlinux)
         </Link>
       </div>
       <p className='mt-2 text-center'>
