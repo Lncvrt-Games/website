@@ -8,6 +8,7 @@ export default function CaptchaCodePage () {
   const [token, setToken] = useState<string | null>(null)
   const [code, setCode] = useState<string | null>(null)
   const [result, setResult] = useState<number>(-1)
+  const [resultMsg, setResultMsg] = useState<string | null>(null)
   const [showCopied, setShowCopied] = useState<boolean>(false)
 
   return (
@@ -28,7 +29,11 @@ export default function CaptchaCodePage () {
               setCode(result.data.data)
               setResult(2)
             } else {
-              setResult(3)
+              if (result.data.message) {
+                setResultMsg(result.data.message)
+              } else {
+                setResult(3)
+              }
             }
           } catch {
             setResult(3)
@@ -44,7 +49,8 @@ export default function CaptchaCodePage () {
           ? 'Unable to verify captcha, please reload page.'
           : result == 2
           ? 'Here is your verification code. It will in 10 minutes or when used.'
-          : 'Failed to get verification code. Please try again later.'}
+          : resultMsg ??
+            'Failed to get verification code. Please try again later.'}
       </p>
       <p
         className='bg-[rgb(64,64,88)] border border-[rgb(88,88,112)] hover:bg-[rgb(88,88,112)] hover:border-[rgb(112,112,136)] rounded-md px-2 py-1 mt-4 transition-colors text-center cursor-pointer'
