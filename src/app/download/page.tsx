@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Metadata } from 'next'
 import { HomeButton } from '../components/HomeButton'
+import { DiscordButton } from '../components/DiscordButton'
 
 export const metadata: Metadata = {
   title: 'Lncvrt Games - Download'
@@ -10,6 +11,7 @@ export default function DownloadPage () {
   return (
     <div className='box'>
       <HomeButton />
+      <DiscordButton />
       <p className='text-center text-4xl'>Downloads</p>
       <p className='text-center text-[18px] mb-2'>
         The official downloads for Lncvrt Games Launcher
