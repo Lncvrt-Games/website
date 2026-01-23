@@ -17,7 +17,7 @@ export default function CaptchaCodePage () {
     <div className='box'>
       <HomeButton />
       <DiscordButton />
-      <p className='mb-4 -mt-2 text-center'>
+      <p className='mb-4 px-8 -mt-2 text-center'>
         Verify you are human to get a code
       </p>
       <Turnstile
