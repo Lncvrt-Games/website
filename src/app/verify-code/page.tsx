@@ -7,7 +7,6 @@ import { DiscordButton } from '../components/DiscordButton'
 import { HomeButton } from '../components/HomeButton'
 
 export default function CaptchaCodePage () {
-  const [token, setToken] = useState<string | null>(null)
   const [code, setCode] = useState<string | null>(null)
   const [result, setResult] = useState<number>(-1)
   const [resultMsg, setResultMsg] = useState<string | null>(null)
@@ -24,7 +23,6 @@ export default function CaptchaCodePage () {
         <Turnstile
           siteKey={process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? ''}
           onSuccess={async token => {
-            setToken(token)
             setResult(0)
             try {
               const result = await axios.post('/api/get-verify-code', {
