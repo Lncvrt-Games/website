@@ -38,7 +38,7 @@ export default function BerryDashWithGunsGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-with-guns/playing.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-with-guns/playing.png'
             }
             width={960}
             height={540}
@@ -48,7 +48,7 @@ export default function BerryDashWithGunsGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-with-guns/stats.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-with-guns/stats.png'
             }
             width={960}
             height={540}

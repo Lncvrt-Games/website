@@ -35,7 +35,7 @@ export default function BerryDashGodotRemakeGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-godot-remake/home.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-godot-remake/home.png'
             }
             width={960}
             height={540}
@@ -45,7 +45,7 @@ export default function BerryDashGodotRemakeGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-godot-remake/playing.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-godot-remake/playing.png'
             }
             width={960}
             height={540}

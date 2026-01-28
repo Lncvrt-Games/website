@@ -38,7 +38,7 @@ export default function BerryDashWithGunsCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-with-guns-custom/playing-1.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-with-guns-custom/playing-1.png'
             }
             width={960}
             height={540}
@@ -48,7 +48,7 @@ export default function BerryDashWithGunsCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-with-guns-custom/playing-2.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-with-guns-custom/playing-2.png'
             }
             width={960}
             height={540}
@@ -58,7 +58,7 @@ export default function BerryDashWithGunsCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-with-guns-custom/stats.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-with-guns-custom/stats.png'
             }
             width={960}
             height={540}

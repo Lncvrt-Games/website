@@ -39,7 +39,7 @@ export default function BerryDashLiteGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-lite/playing.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-lite/playing.png'
             }
             width={960}
             height={540}
@@ -49,7 +49,7 @@ export default function BerryDashLiteGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-lite/stats.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-lite/stats.png'
             }
             width={960}
             height={540}

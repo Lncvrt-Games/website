@@ -34,7 +34,7 @@ export default function BerryDashCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-custom/home.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-custom/home.png'
             }
             width={960}
             height={540}
@@ -44,7 +44,7 @@ export default function BerryDashCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-custom/mode-select.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-custom/mode-select.png'
             }
             width={960}
             height={540}
@@ -54,7 +54,7 @@ export default function BerryDashCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-custom/playing.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-custom/playing.png'
             }
             width={960}
             height={540}
@@ -64,7 +64,7 @@ export default function BerryDashCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-custom/custom.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-custom/custom.png'
             }
             width={960}
             height={540}
@@ -74,7 +74,7 @@ export default function BerryDashCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://cdn-r2.lncvrt.xyz/games/screenshots/berry-dash-custom/icons.png'
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-custom/icons.png'
             }
             width={960}
             height={540}
