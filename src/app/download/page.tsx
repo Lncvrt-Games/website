@@ -98,12 +98,6 @@ export default function DownloadPage () {
                   Linux Fedora/REHL (.rpm)
                 </Link>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-linux.AppImage`}
-                  draggable={false}
-                >
-                  Linux AppImage (Universal)
-                </Link>
-                <Link
                   href={`https://aur.archlinux.org/packages/lncvrt-games-launcher`}
                   draggable={false}
                 >
