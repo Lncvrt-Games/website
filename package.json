@@ -15,20 +15,20 @@
     "@fortawesome/free-solid-svg-icons": "7.1.0",
     "@fortawesome/react-fontawesome": "3.1.1",
     "@marsidev/react-turnstile": "1.4.1",
-    "axios": "1.13.2",
-    "next": "16.1.4",
-    "react": "19.2.3",
-    "react-dom": "19.2.3",
-    "swiper": "12.0.3"
+    "axios": "1.13.4",
+    "next": "16.1.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "swiper": "12.1.0"
   },
   "devDependencies": {
     "typescript": "5.9.3",
-    "@types/node": "25.0.10",
-    "@types/react": "19.2.9",
+    "@types/node": "25.1.0",
+    "@types/react": "19.2.10",
     "@types/react-dom": "19.2.3",
     "@tailwindcss/postcss": "4.1.18",
     "tailwindcss": "4.1.18",
     "eslint": "9.39.2",
-    "eslint-config-next": "16.1.4"
+    "eslint-config-next": "16.1.6"
   }
 }
