@@ -80,7 +80,7 @@ export default function BerryDashSubmitIcon () {
                         token,
                         fileContent: base64Data,
                         name,
-                        price
+                        price: price.toString()
                       },
                       {
                         headers: {
