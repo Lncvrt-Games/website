@@ -107,8 +107,11 @@ export default function BerryDashGameInfo () {
         <Link href='/game/berry-dash/icon-marketplace' draggable={false}>
           View the Icon Marketplace!
         </Link>
-        <Link href='/game/berry-dash/splash' draggable={false}>
+        <Link href='/game/berry-dash/splash/submit' draggable={false}>
           Submit a new Splash Text!
+        </Link>
+        <Link href='/game/berry-dash/splash' draggable={false}>
+          View the Splash Texts!
         </Link>
       </div>
       <p className='text-2xl my-1'>Downloads</p>
