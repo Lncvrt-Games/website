@@ -6,7 +6,7 @@ export function DiscordButton () {
   return (
     <>
       <div className='relative'>
-        <Link href='/discord' className='home-button absolute -top-4 -right-4'>
+        <Link href='/discord' className='top-button absolute -top-4 -right-4'>
           <FontAwesomeIcon icon={faDiscord} />
         </Link>
       </div>

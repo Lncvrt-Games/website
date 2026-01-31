@@ -6,7 +6,7 @@ export function HomeButton () {
   return (
     <>
       <div className='relative'>
-        <Link href='/' className='home-button absolute -top-4 -left-4'>
+        <Link href='/' className='top-button absolute -top-4 -left-4'>
           <FontAwesomeIcon icon={faHome} />
         </Link>
       </div>
