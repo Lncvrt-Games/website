@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import { HomeButton } from '@/app/components/HomeButton'
 import { DiscordButton } from '@/app/components/DiscordButton'
 import axios from 'axios'
+import { BackButton } from '@/app/components/BackButton'
 
 interface MarketplaceIcon {
   username: string
@@ -33,7 +34,7 @@ export default function BerryDashGameInfo () {
 
   return (
     <div className='box text-center'>
-      <HomeButton />
+      <BackButton href='/game/berry-dash' />
       <DiscordButton />
       <p className='px-8 -mt-2 mb-4 text-2xl'>Berry Dash Icon Marketplace</p>
       <p>A browser for the in game icon marketplace!</p>
