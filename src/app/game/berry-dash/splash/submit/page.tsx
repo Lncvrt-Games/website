@@ -32,7 +32,7 @@ export default function BerryDashSubmitSplash () {
           ? 'Loading...'
           : result == -1
           ? 'Verify you are human to submit a splash text'
-          : 'Berry Dash Splash Text Submition'}
+          : 'Berry Dash Splash Text Submission'}
       </p>
       {!loading && (
         <>
