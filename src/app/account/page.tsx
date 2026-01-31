@@ -11,6 +11,8 @@ export default function AccountLoginPage () {
   const router = useRouter()
 
   useEffect(() => {
+    document.title = 'Lncvrt Games - Account'
+
     const token = getCookie('accountToken', '-1')
     if (token === '-1') {
       router.push('/account/login')
