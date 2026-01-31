@@ -105,13 +105,10 @@ export default function BerryDashGameInfo () {
       <p className='text-2xl mt-4 mb-1'>Stuff you can do in the browser</p>
       <div className='downloads'>
         <Link href='/game/berry-dash/icon-marketplace' draggable={false}>
-          View the Icon Marketplace!
-        </Link>
-        <Link href='/game/berry-dash/splash/submit' draggable={false}>
-          Submit a new Splash Text!
+          View the Icon Marketplace! (can upload too)
         </Link>
         <Link href='/game/berry-dash/splash' draggable={false}>
-          View the Splash Texts!
+          View the Splash Texts! (can submit too)
         </Link>
       </div>
       <p className='text-2xl my-1'>Downloads</p>
