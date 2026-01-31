@@ -103,13 +103,14 @@ export default function BerryDashGameInfo () {
         </SwiperSlide>
       </Swiper>
       <p className='text-2xl mt-4 mb-1'>Stuff you can do in the browser</p>
-      <Link
-        href='/game/berry-dash/icon-marketplace'
-        draggable={false}
-        className='button'
-      >
-        View the Icon Marketplace!
-      </Link>
+      <div className='downloads'>
+        <Link href='/game/berry-dash/icon-marketplace' draggable={false}>
+          View the Icon Marketplace!
+        </Link>
+        <Link href='/game/berry-dash/splash' draggable={false}>
+          Submit a new Splash Text!
+        </Link>
+      </div>
       <p className='text-2xl my-1'>Downloads</p>
       <div className='downloads'>
         <Link
