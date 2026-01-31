@@ -17,7 +17,7 @@ interface MarketplaceIcon {
   name: string
 }
 
-export default function BerryDashGameInfo () {
+export default function BerryDashIconMarketplace () {
   const [response, setResponse] = useState<MarketplaceIcon[] | null | -1>(null)
 
   useEffect(() => {
