@@ -1,3 +1,5 @@
+import { faHome } from '@fortawesome/free-regular-svg-icons'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import Link from 'next/link'
 
 export function HomeButton () {
@@ -5,7 +7,7 @@ export function HomeButton () {
     <>
       <div className='relative'>
         <Link href='/' className='home-button absolute -top-4 -left-4'>
-          <span className='material-symbols-outlined'>home</span>
+          <FontAwesomeIcon icon={faHome} />
         </Link>
       </div>
     </>
