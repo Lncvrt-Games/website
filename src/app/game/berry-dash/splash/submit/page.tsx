@@ -14,6 +14,8 @@ export default function BerryDashSubmitSplash () {
   const [loading, setLoading] = useState<boolean>(true)
   const router = useRouter()
 
+  const [text, setText] = useState<string>('')
+
   useEffect(() => {
     document.title = 'Lncvrt Games - Berry Dash Splash Text Submition'
 
@@ -51,10 +53,6 @@ export default function BerryDashSubmitSplash () {
               className='flex flex-col gap-2'
               onSubmit={async e => {
                 e.preventDefault()
-
-                const form = e.currentTarget
-                const formData = new FormData(form)
-                const text = formData.get('text') as string
 
                 try {
                   const result = await axios.post(
@@ -100,8 +98,10 @@ export default function BerryDashSubmitSplash () {
                 placeholder='Text'
                 type='text'
                 className='text-center w-120'
-                required
                 autoComplete='off'
+                value={text}
+                onChange={e => setText(e.target.value)}
+                required
               />
               <button type='submit'>Submit</button>
             </form>
