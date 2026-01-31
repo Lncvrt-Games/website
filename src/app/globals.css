@@ -19,8 +19,15 @@ body {
 }
 
 .box {
-  @apply bg-(--col2) border border-(--col4) rounded-lg shadow-[rgba(0,0,0,0.5)];
-  @apply w-auto p-6 m-2;
+  @apply bg-(--col2) border border-(--col4) rounded-lg w-auto p-6 my-10;
+}
+
+.sub-box {
+  @apply bg-(--col3) border border-(--col5) rounded-lg w-auto p-2;
+}
+
+.sub-box2 {
+  @apply bg-(--col4) border border-(--col6) rounded-lg w-auto p-2;
 }
 
 .games-grid {
@@ -29,7 +36,7 @@ body {
 
 .games-grid a {
   @apply flex flex-col items-center justify-center px-5 py-2.5 m-1 bg-(--col4) border border-(--col6) rounded-lg transition-all duration-200;
-  @apply hover:bg-(--col5) hover:border-(--col7) hover:-translate-y-0.5 min-w-30 w-auto h-32 shadow shadow-[rgba(0,0,0,0.5)];
+  @apply hover:bg-(--col5) hover:border-(--col7) hover:-translate-y-0.5 min-w-30 w-auto h-32 shadow;
 }
 
 .games-grid a img {

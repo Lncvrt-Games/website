@@ -102,7 +102,15 @@ export default function BerryDashGameInfo () {
           />
         </SwiperSlide>
       </Swiper>
-      <p className='text-2xl mt-4 mb-1'>Downloads</p>
+      <p className='text-2xl mt-4 mb-1'>Stuff you can do in the browser</p>
+      <Link
+        href='/game/berry-dash/icon-marketplace'
+        draggable={false}
+        className='button'
+      >
+        View the Icon Marketplace!
+      </Link>
+      <p className='text-2xl my-1'>Downloads</p>
       <div className='downloads'>
         <Link
           href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-1.8.2-android.apk'
