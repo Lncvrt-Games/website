@@ -1,6 +1,5 @@
 'use client'
 
-import './styles.css'
 import { Turnstile } from '@marsidev/react-turnstile'
 import { DiscordButton } from '../../components/DiscordButton'
 import { HomeButton } from '../../components/HomeButton'
