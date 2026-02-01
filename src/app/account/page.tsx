@@ -6,7 +6,7 @@ import { getCookie } from '@/util/cookie'
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 
-export default function AccountLoginPage () {
+export default function AccountPage () {
   const [loading, setLoading] = useState<boolean>(true)
   const router = useRouter()
 

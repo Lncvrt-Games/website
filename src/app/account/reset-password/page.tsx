@@ -8,7 +8,7 @@ import { Suspense, useEffect, useState } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { getCookie } from '@/util/cookie'
 
-function ResetPasswordForm ({ codeParam }: { codeParam: string }) {
+function AccountResetPasswordForm ({ codeParam }: { codeParam: string }) {
   const [loading, setLoading] = useState<boolean>(true)
   const router = useRouter()
 
@@ -128,17 +128,17 @@ function ResetPasswordForm ({ codeParam }: { codeParam: string }) {
   )
 }
 
-export default function ResetPasswordPage () {
+export default function AccountResetPasswordPage () {
   return (
     <Suspense
       fallback={<p className='px-8 -mt-2 -mb-2 text-center'>Loading...</p>}
     >
-      <ResetPasswordPageWithParams />
+      <AccountResetPasswordPageWithParams />
     </Suspense>
   )
 }
 
-function ResetPasswordPageWithParams () {
+function AccountResetPasswordPageWithParams () {
   const params = useSearchParams()
   const code = params.get('code')
 
@@ -151,5 +151,5 @@ function ResetPasswordPageWithParams () {
       </div>
     )
 
-  return <ResetPasswordForm codeParam={code} />
+  return <AccountResetPasswordForm codeParam={code} />
 }
