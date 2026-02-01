@@ -6,6 +6,13 @@ export function setCookie (name: string, value: string): void {
   document.cookie = cookie
 }
 
+export function unsetCookie (name: string): void {
+  const cookie = `${encodeURIComponent(
+    name
+  )}=; Path=/; Max-Age=0; Secure; SameSite=Strict`
+  document.cookie = cookie
+}
+
 export function getCookie (name: string, defaultValue: string): string {
   const cookies = document.cookie.split('; ')
   for (const c of cookies) {
