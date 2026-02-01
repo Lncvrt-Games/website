@@ -42,11 +42,7 @@ export default function AccountPage () {
         >
           Change password
         </Link>
-        <Link
-          href='/account/refresh-login'
-          draggable={false}
-          className='button'
-        >
+        <Link href='/account/login' draggable={false} className='button'>
           Refresh login
         </Link>
         <button
