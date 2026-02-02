@@ -27,36 +27,43 @@ export default function AccountPage () {
       <p className={`px-8 -my-2 text-center`}>
         {loading ? 'Loading...' : 'Account'}
       </p>
-      <div className='flex justify-center flex-col gap-2 mt-6 text-center'>
-        <Link
-          href='/account/change-username'
-          draggable={false}
-          className='button'
-        >
-          Change username
-        </Link>
-        <Link
-          href='/account/change-password'
-          draggable={false}
-          className='button'
-        >
-          Change password
-        </Link>
-        <Link href='/account/login' draggable={false} className='button'>
-          Refresh login
-        </Link>
-        <button
-          onClick={() => {
-            unsetCookie('accountToken')
-            unsetCookie('accountUsername')
-            unsetCookie('accountId')
-            router.push('/account/login')
-          }}
-          draggable={false}
-        >
-          Logout
-        </button>
-      </div>
+      {!loading && (
+        <>
+          <p className='mt-6'>
+            Logged in as: {getCookie('accountUsername', 'N/A')}
+          </p>
+          <div className='flex justify-center flex-col gap-2 mt-4 text-center'>
+            <Link
+              href='/account/change-username'
+              draggable={false}
+              className='button'
+            >
+              Change username
+            </Link>
+            <Link
+              href='/account/change-password'
+              draggable={false}
+              className='button'
+            >
+              Change password
+            </Link>
+            <Link href='/account/login' draggable={false} className='button'>
+              Refresh login
+            </Link>
+            <button
+              onClick={() => {
+                unsetCookie('accountToken')
+                unsetCookie('accountUsername')
+                unsetCookie('accountId')
+                router.push('/account/login')
+              }}
+              draggable={false}
+            >
+              Logout
+            </button>
+          </div>
+        </>
+      )}
     </div>
   )
 }
