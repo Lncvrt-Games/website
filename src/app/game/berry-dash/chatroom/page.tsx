@@ -260,7 +260,7 @@ export default function BerryDashChatroom () {
       )}
       {!connected && (
         <p className='text-center text-red-500'>
-          Not connected to the chatroom
+          Not connected to the chatroom (most likely connecting)
         </p>
       )}
     </div>
