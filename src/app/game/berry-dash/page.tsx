@@ -110,6 +110,9 @@ export default function BerryDashGameInfo () {
         <Link href='/game/berry-dash/splash' draggable={false}>
           View the Splash Texts! (can submit too)
         </Link>
+        <Link href='/game/berry-dash/chatroom' draggable={false}>
+          View & interact with the Chatroom!
+        </Link>
       </div>
       <p className='text-2xl my-1'>Downloads</p>
       <div className='downloads'>
