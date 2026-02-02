@@ -160,8 +160,12 @@ export default function BerryDashLeaderboards () {
                     </p>
                   </div>
                   <p>
-                    {selected != 2 ? 'Berries' : 'Coins'}:{' '}
-                    {item.value.toLocaleString('en-US')}
+                    {selected == 1 || selected == 4
+                      ? 'Berries'
+                      : selected == 2
+                      ? 'Coins'
+                      : 'Score'}
+                    : {item.value.toLocaleString('en-US')}
                   </p>
                 </div>
               )
