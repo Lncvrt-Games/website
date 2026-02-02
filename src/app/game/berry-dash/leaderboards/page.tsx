@@ -151,6 +151,7 @@ export default function BerryDashLeaderboards () {
                               ?.data
                           : 'https://games-r2.lncvrt.xyz/game-assets/berrydash/other/loading.png'
                       }
+                      className='pointer-events-none'
                       width={48}
                       height={48}
                     />
