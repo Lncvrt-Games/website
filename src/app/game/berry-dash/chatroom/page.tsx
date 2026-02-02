@@ -92,7 +92,11 @@ export default function BerryDashChatroom () {
         setMessages(prev =>
           prev.map(msg =>
             msg.id === message.data.id
-              ? { ...msg, content: btoa(message.data.newContent) }
+              ? {
+                  ...msg,
+                  content: message.data.newContent,
+                  editedAt: Number(message.data.editedAt)
+                }
               : msg
           )
         )
@@ -204,7 +208,7 @@ export default function BerryDashChatroom () {
                               )
                             )
                             setEditing(true)
-                            setInput(atob(item.content))
+                            setInput(item.content)
                           }}
                         >
                           <FontAwesomeIcon
@@ -250,7 +254,7 @@ export default function BerryDashChatroom () {
                       )}
                     </p>
                     <p className='w-240 max-w-[calc(100vw-136px)] truncate select-text'>
-                      {atob(item.content)}
+                      {item.content}
                     </p>
                   </div>
                 </div>
