@@ -64,7 +64,7 @@ export default function BerryDashIconMarketplace () {
                 />
               </div>
               <p>Bird Name: {icon.name}</p>
-              <p>Price: {icon.price}</p>
+              <p>Price: {icon.price.toLocaleString('en-US')}</p>
               <p>Designer Name: {icon.username}</p>
             </div>
           ))

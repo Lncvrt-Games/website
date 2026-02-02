@@ -176,7 +176,7 @@ export default function BerryDashSubmitIcon () {
                       ? 'N/A'
                       : name}
                   </p>
-                  <p>Price: {price}</p>
+                  <p>Price: {price.toLocaleString('en-US')}</p>
                   <p>Designer Name: {getCookie('accountUsername', '-1')}</p>
                 </div>
               </div>

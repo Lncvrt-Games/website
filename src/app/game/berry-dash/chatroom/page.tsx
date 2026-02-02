@@ -18,7 +18,7 @@ interface WSMessage {
   data: any
 }
 
-type BirdColor = [number, number, number]
+export type BirdColor = [number, number, number]
 
 interface Message {
   username: string
@@ -35,7 +35,7 @@ interface Message {
   editing: boolean
 }
 
-interface CustomIconEntry {
+export interface CustomIconEntry {
   data: string
   id: string
 }
