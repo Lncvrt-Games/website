@@ -14,7 +14,7 @@ export default function AccountRegisterPage () {
   const router = useRouter()
 
   const [token, setToken] = useState<string | null>(null)
-  const [result, setResult] = useState<number>(0)
+  const [result, setResult] = useState<number>(-1)
 
   const [username, setUsername] = useState<string>('')
   const [email, setEmail] = useState<string>('')
