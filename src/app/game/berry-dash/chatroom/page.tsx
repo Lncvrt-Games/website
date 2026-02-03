@@ -8,7 +8,6 @@ import { getCookie } from '@/util/cookie'
 import { formatHumanTime } from '@/util/time'
 import { faPencil, faTrashCan } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import axios from 'axios'
 import { useEffect, useRef, useState } from 'react'
 
 interface WSMessage {
@@ -35,18 +34,12 @@ interface Message {
   editing: boolean
 }
 
-export interface CustomIconEntry {
-  data: string
-  id: string
-}
-
 export default function BerryDashChatroom () {
   const [connected, setConnected] = useState<boolean>(false)
   const [loggedIn, setLoggedIn] = useState<boolean>(false)
   const [editing, setEditing] = useState<boolean>(false)
   const [token, setToken] = useState<string | null>(null)
   const [messages, setMessages] = useState<Message[]>([])
-  const [customIconCache, setCustomIconCache] = useState<CustomIconEntry[]>([])
   const [ws, setWs] = useState<WebSocket | null>(null)
 
   const messagesDiv = useRef<HTMLDivElement>(null)
@@ -119,42 +112,6 @@ export default function BerryDashChatroom () {
     if (messagesDiv.current) {
       messagesDiv.current.scrollTop = messagesDiv.current.scrollHeight
     }
-    const all = customIconCache.map(icon => icon.id)
-    const allFromMessages = Array.from(
-      new Set(
-        messages
-          .filter(icon => icon.customIcon != null)
-          .map(icon => icon.customIcon as string)
-      )
-    )
-    const notInAllIds = allFromMessages
-      .filter(id => !all.includes(id))
-      .map(id => `"${id}"`)
-      .join(',')
-
-    if (notInAllIds.length != 0) {
-      ;(async () => {
-        const result = await axios.get(
-          `/api/berrydash/icon-marketplace/icon?ids=[${notInAllIds}]`
-        )
-        if (result.data.success) {
-          const add: CustomIconEntry[] = []
-          for (const item of result.data.data) {
-            add.push({
-              data: item.data,
-              id: item.id
-            })
-          }
-          setCustomIconCache(prev => [
-            ...prev,
-            ...result.data.data.map((item: CustomIconEntry) => ({
-              data: item.data,
-              id: item.id
-            }))
-          ])
-        }
-      })()
-    }
   }, [messages])
 
   return (
@@ -181,11 +138,9 @@ export default function BerryDashChatroom () {
                               ? GetIconForUser(item.userId)
                               : item.icon
                           }.png`
-                        : customIconCache.find(i => i.id === item.customIcon)
-                        ? 'data:image/png;base64,' +
-                          customIconCache.find(i => i.id === item.customIcon)
-                            ?.data
-                        : 'https://games-r2.lncvrt.xyz/game-assets/berrydash/other/loading.png'
+                        : '/api/berrydash/icon-marketplace/icon?id=' +
+                          item.customIcon +
+                          '&raw=true'
                     }
                     className='pointer-events-none'
                     width={48}

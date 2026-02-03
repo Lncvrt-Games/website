@@ -3,7 +3,7 @@
 import { BackButton } from '@/app/components/BackButton'
 import { DiscordButton } from '@/app/components/DiscordButton'
 import { useEffect, useState } from 'react'
-import { BirdColor, CustomIconEntry } from '../chatroom/page'
+import { BirdColor } from '../chatroom/page'
 import axios from 'axios'
 import { GetIconForUser } from '@/util/bd'
 
@@ -23,7 +23,6 @@ export default function BerryDashLeaderboards () {
   const [selectedBerryOption, setSelectedBerryOption] = useState<number>(0)
   const [gettingEntries, setGettingEntries] = useState<boolean>(false)
   const [entries, setEntries] = useState<LeaderboardEntry[]>([])
-  const [customIconCache, setCustomIconCache] = useState<CustomIconEntry[]>([])
 
   const Refresh = async () => {
     setGettingEntries(true)
@@ -56,45 +55,6 @@ export default function BerryDashLeaderboards () {
   useEffect(() => {
     if (selected != -1) Refresh()
   }, [selected])
-
-  useEffect(() => {
-    const all = customIconCache.map(icon => icon.id)
-    const allFromMessages = Array.from(
-      new Set(
-        entries
-          .filter(icon => icon.customIcon != null)
-          .map(icon => icon.customIcon as string)
-      )
-    )
-    const notInAllIds = allFromMessages
-      .filter(id => !all.includes(id))
-      .map(id => `"${id}"`)
-      .join(',')
-
-    if (notInAllIds.length != 0) {
-      ;(async () => {
-        const result = await axios.get(
-          `/api/berrydash/icon-marketplace/icon?ids=[${notInAllIds}]`
-        )
-        if (result.data.success) {
-          const add: CustomIconEntry[] = []
-          for (const item of result.data.data) {
-            add.push({
-              data: item.data,
-              id: item.id
-            })
-          }
-          setCustomIconCache(prev => [
-            ...prev,
-            ...result.data.data.map((item: CustomIconEntry) => ({
-              data: item.data,
-              id: item.id
-            }))
-          ])
-        }
-      })()
-    }
-  }, [entries])
 
   return (
     <div className='box'>
@@ -145,11 +105,9 @@ export default function BerryDashLeaderboards () {
                                 ? GetIconForUser(item.id)
                                 : item.icon
                             }.png`
-                          : customIconCache.find(i => i.id === item.customIcon)
-                          ? 'data:image/png;base64,' +
-                            customIconCache.find(i => i.id === item.customIcon)
-                              ?.data
-                          : 'https://games-r2.lncvrt.xyz/game-assets/berrydash/other/loading.png'
+                          : '/api/berrydash/icon-marketplace/icon?id=' +
+                            item.customIcon +
+                            '&raw=true'
                       }
                       className='pointer-events-none'
                       width={48}
