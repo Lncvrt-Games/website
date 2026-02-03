@@ -114,7 +114,7 @@ export default function BerryDashGameInfo () {
           View & interact with the Chatroom!
         </Link>
         <Link href='/game/berry-dash/leaderboards' draggable={false}>
-          View the Leaderboards
+          View the Leaderboards!
         </Link>
       </div>
       <p className='text-2xl my-1'>Downloads</p>

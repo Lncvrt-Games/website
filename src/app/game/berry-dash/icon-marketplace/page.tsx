@@ -5,6 +5,7 @@ import axios from 'axios'
 import { BackButton } from '@/app/components/BackButton'
 import { ReloadButton } from '@/app/components/ReloadButton'
 import { UploadButton } from '@/app/components/UploadButton'
+import { CustomIconEntry } from '../chatroom/page'
 
 interface MarketplaceIcon {
   username: string
@@ -19,6 +20,7 @@ interface MarketplaceIcon {
 
 export default function BerryDashIconMarketplace () {
   const [response, setResponse] = useState<MarketplaceIcon[] | null | -1>(null)
+  const [customIconCache, setCustomIconCache] = useState<CustomIconEntry[]>([])
 
   async function Refresh () {
     try {
@@ -33,6 +35,42 @@ export default function BerryDashIconMarketplace () {
     document.title = 'Lncvrt Games - Berry Dash Icon Marketplace'
     Refresh()
   }, [])
+
+  useEffect(() => {
+    if (response == null || response == -1) return
+    const all = customIconCache.map(icon => icon.id)
+    const allFromMessages = Array.from(
+      new Set(response.filter(icon => icon.id != null).map(icon => icon.id))
+    )
+    const notInAllIds = allFromMessages
+      .filter(id => !all.includes(id))
+      .map(id => `"${id}"`)
+      .join(',')
+
+    if (notInAllIds.length != 0) {
+      ;(async () => {
+        const result = await axios.get(
+          `/api/berrydash/icon-marketplace/icon?ids=[${notInAllIds}]`
+        )
+        if (result.data.success) {
+          const add: CustomIconEntry[] = []
+          for (const item of result.data.data) {
+            add.push({
+              data: item.data,
+              id: item.id
+            })
+          }
+          setCustomIconCache(prev => [
+            ...prev,
+            ...result.data.data.map((item: CustomIconEntry) => ({
+              data: item.data,
+              id: item.id
+            }))
+          ])
+        }
+      })()
+    }
+  }, [response])
 
   return (
     <div className='box text-center'>
@@ -56,7 +94,12 @@ export default function BerryDashIconMarketplace () {
             <div className='sub-box2'>
               <div className='bg-(--col8) rounded-md w-fit h-fit p-2 mx-auto'>
                 <img
-                  src={`data:image/png;base64,${icon.data}`}
+                  src={
+                    customIconCache.find(i => i.id === icon.id)
+                      ? 'data:image/png;base64,' +
+                        customIconCache.find(i => i.id === icon.id)?.data
+                      : 'https://games-r2.lncvrt.xyz/game-assets/berrydash/other/loading.png'
+                  }
                   width={96}
                   height={96}
                   draggable={false}
