@@ -5,6 +5,7 @@ import { HomeButton } from '../components/HomeButton'
 import { DiscordButton } from '../components/DiscordButton'
 import { useEffect, useState } from 'react'
 import axios from 'axios'
+import { UAParser } from 'ua-parser-js'
 
 export default function DownloadPage () {
   const [platform, setPlatform] = useState<string>('')
@@ -20,6 +21,31 @@ export default function DownloadPage () {
         setVersion(-1)
       }
     })()
+  }, [])
+
+  useEffect(() => {
+    const parser = new UAParser(navigator.userAgent)
+    const { os } = parser.getResult()
+
+    queueMicrotask(() => {
+      switch (os.name) {
+        case 'Windows':
+          setPlatform('windows')
+          break
+        case 'macOS':
+          setPlatform('macos')
+          break
+        case 'Linux':
+          setPlatform('linux')
+          break
+        case 'iOS':
+          setPlatform('ios')
+          break
+        case 'Android':
+          setPlatform('android')
+          break
+      }
+    })
   }, [])
 
   return (
