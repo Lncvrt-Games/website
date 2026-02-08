@@ -68,8 +68,7 @@ export default function Home () {
       <div className='games-grid'>
         <Link href='/game/xps' draggable={false}>
           <Image
-            src={'https://cdn.lncvrt.xyz/xps/square.png'}
-            className='rounded-2xl border-2 border-[rgb(72,72,72)]'
+            src={'https://cdn.lncvrt.xyz/xps/squircle.png'}
             width={64}
             height={64}
             draggable={false}
