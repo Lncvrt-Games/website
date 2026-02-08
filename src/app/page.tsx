@@ -64,6 +64,20 @@ export default function Home () {
           <span>Berry Dash with Guns</span>
         </Link>
       </div>
+      <p className='text-center text-xl mt-2'>GDPS&apos;s</p>
+      <div className='games-grid'>
+        <Link href='/game/xps' draggable={false}>
+          <Image
+            src={'https://cdn.lncvrt.xyz/xps/square.png'}
+            className='rounded-2xl border-2 border-[rgb(72,72,72)]'
+            width={64}
+            height={64}
+            draggable={false}
+            alt=''
+          />
+          <span>XPS</span>
+        </Link>
+      </div>
       <p className='text-center text-xl mt-2'>
         Non-official but Verified games
       </p>
