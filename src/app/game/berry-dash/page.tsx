@@ -120,13 +120,13 @@ export default function BerryDashGameInfo () {
       <p className='text-2xl my-1'>Downloads</p>
       <div className='downloads'>
         <Link
-          href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-1.8.2-android.apk'
+          href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-26.1-android.apk'
           draggable={false}
         >
           Android
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-1.8.2-ios.ipa'
+          href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-26.1-ios.ipa'
           draggable={false}
         >
           iOS
