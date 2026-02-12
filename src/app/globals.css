@@ -71,6 +71,10 @@ select {
   @apply bg-(--col4) hover:bg-(--col5) border border-(--col6) hover:border-(--col8) hover:-translate-y-0.5 rounded-lg px-4 py-2 inline-block transition-all duration-200 cursor-pointer;
 }
 
+button:disabled {
+  @apply bg-(--col3) hover:bg-(--col4) border border-(--col5) hover:border-(--col7);
+}
+
 .top-button {
   @apply bg-(--col4) hover:bg-(--col5) border border-(--col6) hover:border-(--col7) hover:-translate-y-px rounded-full transition-all h-10 w-10 flex items-center justify-center;
 }
