@@ -192,18 +192,24 @@ export default function BerryDashLeaderboards () {
                     <Image
                       src={
                         !item.customIcon
-                          ? `https://games-r2.lncvrt.xyz/game-assets/berrydash/icons/bird_${
+                          ? `/api/berrydash/render-icon?icon=${
                               item.icon === 1
                                 ? GetIconForUser(item.id)
                                 : item.icon
-                            }.png`
+                            }&overlay=${item.overlay}&birdR=${
+                              item.birdColor[0]
+                            }&birdG=${item.birdColor[1]}&birdB=${
+                              item.birdColor[2]
+                            }&overlayR=${item.overlayColor[0]}&overlayG=${
+                              item.overlayColor[1]
+                            }&overlayB=${item.overlayColor[2]}`
                           : `/api/berrydash/icon-marketplace/icon?id=${item.customIcon}&raw=true`
                       }
                       className='pointer-events-none'
                       width={48}
                       height={48}
                       alt=''
-                      unoptimized
+                      unoptimized={true}
                     />
                     <p>
                       {item.username} (#{index + 1})
