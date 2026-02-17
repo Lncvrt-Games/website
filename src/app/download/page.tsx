@@ -96,13 +96,13 @@ export default function DownloadPage () {
             {platform == 'macos' && (
               <>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-macos-silicon.dmg`}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-macos-arm64.dmg`}
                   draggable={false}
                 >
                   macOS Apple Silicon (M1, M2, etc.)
                 </Link>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-macos-intel.dmg`}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-macos-x64.dmg`}
                   draggable={false}
                 >
                   macOS Intel (x64)
