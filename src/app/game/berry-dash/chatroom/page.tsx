@@ -149,11 +149,10 @@ export default function BerryDashChatroom () {
                           item.customIcon +
                           '&raw=true'
                     }
-                    className='pointer-events-none'
                     width={48}
                     height={48}
                     alt=''
-                    unoptimized={true}
+                    className='pointer-events-none scale-x-[-1]'
                   />
                   <div>
                     {item.userId == Number(getCookie('accountId', '-1')) && (
