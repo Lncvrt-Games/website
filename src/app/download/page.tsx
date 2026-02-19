@@ -1,15 +1,16 @@
 'use client'
 
 import Link from 'next/link'
-import { HomeButton } from '../components/HomeButton'
-import { DiscordButton } from '../components/DiscordButton'
-import { useEffect, useState } from 'react'
+import { HomeButton } from '../../components/HomeButton'
+import { DiscordButton } from '../../components/DiscordButton'
+import { useEffect, useRef, useState } from 'react'
 import axios from 'axios'
 import { UAParser } from 'ua-parser-js'
 
 export default function DownloadPage () {
   const [platform, setPlatform] = useState<string>('')
   const [version, setVersion] = useState<string | number | null>(null)
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
 
   useEffect(() => {
     document.title = 'Lncvrt Games - Download'
@@ -21,6 +22,15 @@ export default function DownloadPage () {
         setVersion(-1)
       }
     })()
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [])
 
   useEffect(() => {
@@ -50,7 +60,7 @@ export default function DownloadPage () {
 
   return (
     <div className='box'>
-      <HomeButton />
+      <HomeButton refLink={backButtonRef} />
       <DiscordButton />
       <p className='text-center text-4xl'>Downloads</p>
       <p className='text-center text-[18px] mb-2'>

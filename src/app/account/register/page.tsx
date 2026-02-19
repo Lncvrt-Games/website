@@ -1,17 +1,18 @@
 'use client'
 
 import { Turnstile } from '@marsidev/react-turnstile'
-import { DiscordButton } from '../../components/DiscordButton'
+import { DiscordButton } from '../../../components/DiscordButton'
 import axios from 'axios'
 import { getCookie } from '@/util/cookie'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { BackButton } from '@/app/components/BackButton'
+import { BackButton } from '@/components/BackButton'
 
 export default function AccountRegisterPage () {
   const [loading, setLoading] = useState<boolean>(true)
   const router = useRouter()
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
 
   const [token, setToken] = useState<string | null>(null)
   const [result, setResult] = useState<number>(-1)
@@ -28,12 +29,21 @@ export default function AccountRegisterPage () {
     const token = getCookie('accountToken', '-1')
     if (token !== '-1') {
       router.push('/account')
-    } else setLoading(false)
-  }, [])
+    } else setTimeout(() => setLoading(false), 0)
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [router])
 
   return (
     <div className='box'>
-      <BackButton href='/account/login' />
+      <BackButton href='/account/login' refLink={backButtonRef} />
       <DiscordButton />
       <p className={`px-8 ${loading ? '-my-2' : 'mb-4 -mt-2'} text-center`}>
         {loading

@@ -1,10 +1,10 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import axios from 'axios'
-import { BackButton } from '@/app/components/BackButton'
-import { ReloadButton } from '@/app/components/ReloadButton'
-import { UploadButton } from '@/app/components/UploadButton'
+import { BackButton } from '@/components/BackButton'
+import { ReloadButton } from '@/components/ReloadButton'
+import { UploadButton } from '@/components/UploadButton'
 import Image from 'next/image'
 
 interface MarketplaceIcon {
@@ -20,6 +20,7 @@ interface MarketplaceIcon {
 
 export default function BerryDashIconMarketplace () {
   const [response, setResponse] = useState<MarketplaceIcon[] | null | -1>(null)
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
 
   async function Refresh () {
     try {
@@ -33,11 +34,20 @@ export default function BerryDashIconMarketplace () {
   useEffect(() => {
     document.title = 'Lncvrt Games - Berry Dash Icon Marketplace'
     setTimeout(() => Refresh(), 0)
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [])
 
   return (
     <div className='box text-center'>
-      <BackButton href='/game/berry-dash' />
+      <BackButton href='/game/berry-dash' refLink={backButtonRef} />
       <UploadButton href='/game/berry-dash/icon-marketplace/upload' />
       <ReloadButton
         action={() => {

@@ -1,18 +1,29 @@
 'use client'
 
 import Link from 'next/link'
-import { useEffect } from 'react'
-import { DiscordButton } from '@/app/components/DiscordButton'
-import { BackButton } from '@/app/components/BackButton'
+import { useEffect, useRef } from 'react'
+import { DiscordButton } from '@/components/DiscordButton'
+import { BackButton } from '@/components/BackButton'
 
 export default function XPSGameDownloads () {
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
+
   useEffect(() => {
     document.title = "Lncvrt Games - Xytriza's GDPS Downloads"
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [])
 
   return (
     <div className='box text-center'>
-      <BackButton href='/game/xps' />
+      <BackButton href='/game/xps' refLink={backButtonRef} />
       <DiscordButton href='https://discord.gg/9Yg7NX2HtG' />
       <p className='px-10 -my-2 mb-4 text-3xl'>Xytriza&apos;s GDPS Downloads</p>
       <div className='downloads lg:max-w-[60vw] md:max-w-[80vw] flex-col'>

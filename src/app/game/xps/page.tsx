@@ -1,18 +1,29 @@
 'use client'
 
 import Link from 'next/link'
-import { useEffect } from 'react'
-import { HomeButton } from '@/app/components/HomeButton'
-import { DiscordButton } from '@/app/components/DiscordButton'
+import { useEffect, useRef } from 'react'
+import { HomeButton } from '@/components/HomeButton'
+import { DiscordButton } from '@/components/DiscordButton'
 
 export default function XPSGame () {
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
+
   useEffect(() => {
     document.title = "Lncvrt Games - Xytriza's GDPS"
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [])
 
   return (
     <div className='box text-center'>
-      <HomeButton />
+      <HomeButton refLink={backButtonRef} />
       <DiscordButton href='https://discord.gg/9Yg7NX2HtG' />
       <p className='text-4xl'>Xytriza&apos;s GDPS</p>
       <p>

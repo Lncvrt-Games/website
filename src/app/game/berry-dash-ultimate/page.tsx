@@ -3,18 +3,29 @@
 import 'swiper/css'
 import 'swiper/css/navigation'
 import Link from 'next/link'
-import { useEffect } from 'react'
-import { HomeButton } from '@/app/components/HomeButton'
-import { DiscordButton } from '@/app/components/DiscordButton'
+import { useEffect, useRef } from 'react'
+import { HomeButton } from '@/components/HomeButton'
+import { DiscordButton } from '@/components/DiscordButton'
 
 export default function BerryDashUltimateGameInfo () {
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
+
   useEffect(() => {
     document.title = 'Lncvrt Games - Berry Dash Ultimate'
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [])
 
   return (
     <div className='box text-center'>
-      <HomeButton />
+      <HomeButton refLink={backButtonRef} />
       <DiscordButton />
       <p className='text-4xl'>Berry Dash Ultimate</p>
       <p>

@@ -1,13 +1,14 @@
 'use client'
 
-import { BackButton } from '@/app/components/BackButton'
-import { ReloadButton } from '@/app/components/ReloadButton'
-import { UploadButton } from '@/app/components/UploadButton'
+import { BackButton } from '@/components/BackButton'
+import { ReloadButton } from '@/components/ReloadButton'
+import { UploadButton } from '@/components/UploadButton'
 import axios from 'axios'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 export default function BerryDashSplash () {
   const [response, setResponse] = useState<string | null | -1>(null)
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
 
   async function Refresh () {
     try {
@@ -20,12 +21,21 @@ export default function BerryDashSplash () {
 
   useEffect(() => {
     document.title = 'Lncvrt Games - Berry Dash Splash Texts'
-    Refresh()
+    setTimeout(() => Refresh(), 0)
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [])
 
   return (
     <div className='box'>
-      <BackButton href='/game/berry-dash' />
+      <BackButton href='/game/berry-dash' refLink={backButtonRef} />
       <UploadButton href='/game/berry-dash/splash/submit' />
       <ReloadButton
         action={() => {

@@ -1,8 +1,8 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
-import { DiscordButton } from './components/DiscordButton'
-import { AccountButton } from './components/AccountButton'
+import { DiscordButton } from '../components/DiscordButton'
+import { AccountButton } from '../components/AccountButton'
 
 export const metadata: Metadata = {
   title: 'Lncvrt Games - Home',

@@ -1,8 +1,8 @@
 'use client'
 
 import './styles.css'
-import { BackButton } from '@/app/components/BackButton'
-import { DiscordButton } from '@/app/components/DiscordButton'
+import { BackButton } from '@/components/BackButton'
+import { DiscordButton } from '@/components/DiscordButton'
 import { GetIconForUser } from '@/util/bd'
 import { getCookie } from '@/util/cookie'
 import { formatHumanTime } from '@/util/time'
@@ -42,6 +42,7 @@ export default function BerryDashChatroom () {
   const [token, setToken] = useState<string | null>(null)
   const [messages, setMessages] = useState<Message[]>([])
   const [ws, setWs] = useState<WebSocket | null>(null)
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
 
   const messagesDiv = useRef<HTMLDivElement>(null)
   const [input, setInput] = useState<string>('')
@@ -110,6 +111,17 @@ export default function BerryDashChatroom () {
   }, [])
 
   useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [])
+
+  useEffect(() => {
     if (messagesDiv.current) {
       messagesDiv.current.scrollTop = messagesDiv.current.scrollHeight
     }
@@ -117,7 +129,7 @@ export default function BerryDashChatroom () {
 
   return (
     <div className='box'>
-      <BackButton href='/game/berry-dash' />
+      <BackButton href='/game/berry-dash' refLink={backButtonRef} />
       <DiscordButton />
       <p className='px-8 mb-4 -mt-2 text-center text-2xl'>
         Berry Dash Chatroom

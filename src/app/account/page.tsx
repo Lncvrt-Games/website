@@ -1,15 +1,16 @@
 'use client'
 
-import { HomeButton } from '@/app/components/HomeButton'
-import { DiscordButton } from '@/app/components/DiscordButton'
+import { HomeButton } from '@/components/HomeButton'
+import { DiscordButton } from '@/components/DiscordButton'
 import { getCookie, unsetCookie } from '@/util/cookie'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 
 export default function AccountPage () {
   const [loading, setLoading] = useState<boolean>(true)
   const router = useRouter()
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
 
   useEffect(() => {
     document.title = 'Lncvrt Games - Account'
@@ -17,12 +18,21 @@ export default function AccountPage () {
     const token = getCookie('accountToken', '-1')
     if (token === '-1') {
       router.push('/account/login')
-    } else setLoading(false)
+    } else setTimeout(() => setLoading(false), 0)
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [router])
 
   return (
     <div className='box'>
-      <HomeButton />
+      <HomeButton refLink={backButtonRef} />
       <DiscordButton />
       <p className={`px-8 -my-2 text-center`}>
         {loading ? 'Loading...' : 'Account'}

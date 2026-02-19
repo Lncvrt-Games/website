@@ -2,19 +2,31 @@
 
 import { Turnstile } from '@marsidev/react-turnstile'
 import axios from 'axios'
-import { useState } from 'react'
-import { DiscordButton } from '../components/DiscordButton'
-import { HomeButton } from '../components/HomeButton'
+import { useEffect, useRef, useState } from 'react'
+import { DiscordButton } from '../../components/DiscordButton'
+import { HomeButton } from '../../components/HomeButton'
 
 export default function CaptchaCodePage () {
   const [code, setCode] = useState<string | null>(null)
   const [result, setResult] = useState<number>(-1)
   const [resultMsg, setResultMsg] = useState<string | null>(null)
   const [showCopied, setShowCopied] = useState<boolean>(false)
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [])
 
   return (
     <div className='box'>
-      <HomeButton />
+      <HomeButton refLink={backButtonRef} />
       <DiscordButton />
       <p className='mb-4 px-8 -mt-2 text-center'>
         Verify you are human to get a code

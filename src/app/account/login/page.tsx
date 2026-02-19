@@ -2,17 +2,18 @@
 
 import { useRouter, useSearchParams } from 'next/navigation'
 import { getCookie, setCookie } from '@/util/cookie'
-import { Suspense, useEffect, useState } from 'react'
-import { HomeButton } from '@/app/components/HomeButton'
-import { DiscordButton } from '@/app/components/DiscordButton'
+import { Suspense, useEffect, useRef, useState } from 'react'
+import { HomeButton } from '@/components/HomeButton'
+import { DiscordButton } from '@/components/DiscordButton'
 import axios from 'axios'
 import Link from 'next/link'
-import { BackButton } from '@/app/components/BackButton'
+import { BackButton } from '@/components/BackButton'
 
 function AccountLoginForm ({ redirect }: { redirect: string | null }) {
   const [loading, setLoading] = useState<boolean>(true)
   const [alreadyLoggedIn, setAlreadyLoggedIn] = useState<boolean>(false)
   const router = useRouter()
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
 
   const [username, setUsername] = useState<string>('')
   const [password, setPassword] = useState<string>('')
@@ -23,14 +24,27 @@ function AccountLoginForm ({ redirect }: { redirect: string | null }) {
     const token = getCookie('accountToken', '-1')
     if (token !== '-1') {
       document.title = 'Lncvrt Games - Account Login'
-      setAlreadyLoggedIn(true)
+      setTimeout(() => setAlreadyLoggedIn(true), 0)
     }
-    setLoading(false)
+    setTimeout(() => setLoading(false), 0)
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [router])
 
   return (
     <div className='box'>
-      {alreadyLoggedIn ? <BackButton href='/account' /> : <HomeButton />}
+      {alreadyLoggedIn ? (
+        <BackButton href='/account' refLink={backButtonRef} />
+      ) : (
+        <HomeButton refLink={backButtonRef} />
+      )}
       <DiscordButton />
       <p className={`px-8 ${loading ? '-my-2' : 'mb-4 -mt-2'} text-center`}>
         {loading

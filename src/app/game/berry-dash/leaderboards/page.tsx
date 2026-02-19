@@ -1,8 +1,8 @@
 'use client'
 
-import { BackButton } from '@/app/components/BackButton'
-import { DiscordButton } from '@/app/components/DiscordButton'
-import { useCallback, useEffect, useState } from 'react'
+import { BackButton } from '@/components/BackButton'
+import { DiscordButton } from '@/components/DiscordButton'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { BirdColor } from '../chatroom/page'
 import axios from 'axios'
 import { GetIconForUser } from '@/util/bd'
@@ -84,6 +84,8 @@ export default function BerryDashLeaderboards () {
   const [selectedBerryOption, setSelectedBerryOption] = useState<number>(0)
   const [gettingEntries, setGettingEntries] = useState<boolean>(false)
   const [entries, setEntries] = useState<(LeaderboardEntry | Account)[]>([])
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
+  const backButtonRef2 = useRef<HTMLButtonElement>(null)
 
   const Refresh = useCallback(async () => {
     setGettingEntries(true)
@@ -137,6 +139,16 @@ export default function BerryDashLeaderboards () {
 
   useEffect(() => {
     document.title = 'Lncvrt Games - Berry Dash Leaderboards'
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+        backButtonRef2.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [])
 
   useEffect(() => {
@@ -146,7 +158,7 @@ export default function BerryDashLeaderboards () {
   return (
     <div className='box'>
       {selected == -1 ? (
-        <BackButton href='/game/berry-dash' />
+        <BackButton href='/game/berry-dash' refLink={backButtonRef} />
       ) : (
         <BackButton
           onClick={() => {
@@ -155,6 +167,7 @@ export default function BerryDashLeaderboards () {
             setSelectedBerryOption(0)
             setSelected(-1)
           }}
+          refButton={backButtonRef2}
         />
       )}
       <DiscordButton />

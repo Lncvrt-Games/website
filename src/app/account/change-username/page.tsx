@@ -1,15 +1,16 @@
 'use client'
 
-import { DiscordButton } from '@/app/components/DiscordButton'
+import { DiscordButton } from '@/components/DiscordButton'
 import axios from 'axios'
-import { BackButton } from '@/app/components/BackButton'
-import { useEffect, useState } from 'react'
+import { BackButton } from '@/components/BackButton'
+import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { getCookie, setCookie } from '@/util/cookie'
 
 export default function AccountChangeUsernamePage () {
   const [loading, setLoading] = useState<boolean>(true)
   const router = useRouter()
+  const backButtonRef = useRef<HTMLAnchorElement>(null)
 
   const [newUsername, setNewUsername] = useState<string>('')
 
@@ -19,12 +20,21 @@ export default function AccountChangeUsernamePage () {
     const token = getCookie('accountToken', '-1')
     if (token === '-1') {
       router.push('/account/login')
-    } else setLoading(false)
+    } else setTimeout(() => setLoading(false), 0)
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        backButtonRef.current?.click()
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
   }, [router])
 
   return (
     <div className='box'>
-      <BackButton href='/account' />
+      <BackButton href='/account' refLink={backButtonRef} />
       <DiscordButton />
       <p className={`px-8 ${loading ? '-my-2' : 'mb-4 -mt-2'} text-center`}>
         {loading ? 'Loading...' : 'Change Lncvrt Games Account Username'}
