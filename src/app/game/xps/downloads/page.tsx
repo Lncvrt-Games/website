@@ -5,7 +5,7 @@ import { useEffect } from 'react'
 import { DiscordButton } from '@/app/components/DiscordButton'
 import { BackButton } from '@/app/components/BackButton'
 
-export default function BerryDashGameInfo () {
+export default function XPSGameDownloads () {
   useEffect(() => {
     document.title = "Lncvrt Games - Xytriza's GDPS Downloads"
   }, [])
