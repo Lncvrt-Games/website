@@ -15,7 +15,7 @@ export default function BerryDashGameInfo () {
       <BackButton href='/game/xps' />
       <DiscordButton href='https://discord.gg/9Yg7NX2HtG' />
       <p className='px-10 -my-2 mb-4 text-3xl'>Xytriza&apos;s GDPS Downloads</p>
-      <div className='downloads lg:max-w-[60vw] md:max-w-[80vw]'>
+      <div className='downloads lg:max-w-[60vw] md:max-w-[80vw] flex-col'>
         <Link
           href='https://games-r2.lncvrt.xyz/xps/XPS-2.2-1.0.0-android.apk'
           draggable={false}
