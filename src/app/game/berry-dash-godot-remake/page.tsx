@@ -66,6 +66,18 @@ export default function BerryDashGodotRemakeGameInfo () {
       </Swiper>
       <p className='text-2xl mt-4 mb-1'>Downloads</p>
       <div className='downloads'>
+        <Link
+          href='https://games-r2.lncvrt.xyz/berry-dash-godot-remake/Berry-Dash-Godot-Remake-1.1.0-android.apk'
+          draggable={false}
+        >
+          Android
+        </Link>
+        <Link
+          href='https://games-r2.lncvrt.xyz/berry-dash-godot-remake/Berry-Dash-Godot-Remake-1.1.0-ios.ipa'
+          draggable={false}
+        >
+          iOS
+        </Link>
         <Link href='/download' draggable={false}>
           Windows, macOS, or Linux
         </Link>
