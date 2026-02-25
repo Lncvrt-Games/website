@@ -56,6 +56,16 @@ export default function BerryDashGodotRemakeGameInfo () {
         <SwiperSlide>
           <Image
             src={
+              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-godot-remake/settings.png'
+            }
+            width={960}
+            height={540}
+            alt=''
+          />
+        </SwiperSlide>
+        <SwiperSlide>
+          <Image
+            src={
               'https://games-r2.lncvrt.xyz/screenshots/berry-dash-godot-remake/playing.png'
             }
             width={960}
