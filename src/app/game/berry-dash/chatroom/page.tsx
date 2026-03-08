@@ -147,7 +147,7 @@ export default function BerryDashChatroom () {
                     src={
                       !item.customIcon
                         ? `/api/berrydash/render-icon?icon=${
-                            item.icon === 1
+                            item.icon == 1
                               ? GetIconForUser(item.userId)
                               : item.icon
                           }&overlay=${item.overlay}&birdR=${
