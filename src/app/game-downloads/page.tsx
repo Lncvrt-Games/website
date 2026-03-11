@@ -125,12 +125,13 @@ export default function GameDownloadsPage () {
                       <button
                         key={v.game + '-' + v.id + '-' + key}
                         onClick={async e => {
-                          e.currentTarget.disabled = true
+                          const btn = e.currentTarget
+                          btn.disabled = true
                           const result = await axios.get(
                             `/api/launcher/download?downloadId=${value}&versionId=${v.id}`
                           )
                           downloadFile(result.data.data.url)
-                          e.currentTarget.disabled = false
+                          btn.disabled = false
                         }}
                       >
                         {replaceName(key)}
