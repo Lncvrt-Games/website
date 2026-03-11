@@ -37,6 +37,7 @@ export default function GameDownloadsPage () {
     VersionManifest | 0 | -1
   >(0)
   const backButtonRef = useRef<HTMLAnchorElement>(null)
+  const [game, setGame] = useState<number>(-1)
 
   useEffect(() => {
     document.title = 'Lncvrt Games - Game Downloads'
@@ -94,30 +95,52 @@ export default function GameDownloadsPage () {
           {versionManifest == 0 ? 'Loading' : 'Failed to get launcher manifest'}
         </p>
       ) : (
-        <div className='flex flex-col gap-2'>
-          {versionManifest.versions.map(v => (
-            <div key={v.game + '-' + v.id} className='sub-box'>
-              <p className='text-center'>Downloads for {v.displayName}</p>
-              <div className='flex flex-row gap-2 justify-center'>
-                {Object.entries(v.downloads).map(([key, value]) => (
-                  <button
-                    key={v.game + '-' + v.id + '-' + key}
-                    onClick={async e => {
-                      e.currentTarget.disabled = true
-                      const result = await axios.get(
-                        `/api/launcher/download?downloadId=${value}&versionId=${v.id}`
-                      )
-                      downloadFile(result.data.data.url)
-                      e.currentTarget.disabled = false
-                    }}
-                  >
-                    {replaceName(key)}
-                  </button>
+        <>
+          <div>
+            <p className='text-center'>Game Filter</p>
+            <div className='flex justify-center mb-4'>
+              <select
+                value={game}
+                onChange={e => setGame(Number(e.target.value))}
+              >
+                <option value='-1'>Off</option>
+                {versionManifest.games.map(g => (
+                  <option value={g.id}>{g.name}</option>
                 ))}
-              </div>
+              </select>
             </div>
-          ))}
-        </div>
+          </div>
+          <div className='flex flex-col gap-2'>
+            {versionManifest.versions
+              .filter(v => {
+                if (game == -1) return 1
+                if (game == v.game) return 1
+                return 0
+              })
+              .map(v => (
+                <div key={v.game + '-' + v.id} className='sub-box'>
+                  <p className='text-center'>Downloads for {v.displayName}</p>
+                  <div className='flex flex-row gap-2 justify-center'>
+                    {Object.entries(v.downloads).map(([key, value]) => (
+                      <button
+                        key={v.game + '-' + v.id + '-' + key}
+                        onClick={async e => {
+                          e.currentTarget.disabled = true
+                          const result = await axios.get(
+                            `/api/launcher/download?downloadId=${value}&versionId=${v.id}`
+                          )
+                          downloadFile(result.data.data.url)
+                          e.currentTarget.disabled = false
+                        }}
+                      >
+                        {replaceName(key)}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ))}
+          </div>
+        </>
       )}
     </div>
   )
