@@ -86,8 +86,8 @@ export default function GameDownloadsPage () {
     <div className='box'>
       <HomeButton refLink={backButtonRef} />
       <DiscordButton />
-      <p className='text-center text-4xl'>Game Downloads</p>
-      <p className='text-center text-[18px] mb-2'>
+      <p className='text-center text-2xl sm:text-4xl'>Game Downloads</p>
+      <p className='text-center text-sm sm:text-[18px] mb-2'>
         The launcher's download sources, in a website!
       </p>
       {versionManifest == 0 || versionManifest == -1 ? (
@@ -100,12 +100,15 @@ export default function GameDownloadsPage () {
             <p className='text-center'>Game Filter</p>
             <div className='flex justify-center mb-4'>
               <select
+                className='w-full max-w-xs'
                 value={game}
                 onChange={e => setGame(Number(e.target.value))}
               >
                 <option value='-1'>Off</option>
                 {versionManifest.games.map(g => (
-                  <option value={g.id}>{g.name}</option>
+                  <option key={g.id} value={g.id}>
+                    {g.name}
+                  </option>
                 ))}
               </select>
             </div>
@@ -119,11 +122,14 @@ export default function GameDownloadsPage () {
               })
               .map(v => (
                 <div key={v.game + '-' + v.id} className='sub-box'>
-                  <p className='text-center'>Downloads for {v.displayName}</p>
-                  <div className='flex flex-row gap-2 justify-center'>
+                  <p className='text-center text-sm sm:text-base'>
+                    Downloads for {v.displayName}
+                  </p>
+                  <div className='flex flex-row flex-wrap gap-2 justify-center'>
                     {Object.entries(v.downloads).map(([key, value]) => (
                       <button
                         key={v.game + '-' + v.id + '-' + key}
+                        className='text-sm sm:text-base'
                         onClick={async e => {
                           const btn = e.currentTarget
                           btn.disabled = true
