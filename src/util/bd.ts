@@ -1,4 +1,4 @@
-export const GetIconForUser = (user: number) => {
+export const GetIconForUser = (user: number): number => {
   if (user == 1) return -1
   else if (user == 2) return -2
   else if (user == 4) return -3

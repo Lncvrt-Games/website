@@ -70,6 +70,8 @@ function AccountLoginForm ({ redirect }: { redirect: string | null }) {
                     setCookie('accountUsername', result.data.data.username)
                   if (result.data.data.id)
                     setCookie('accountId', result.data.data.id)
+                  if (result.data.data.admin)
+                    setCookie('accountAdmin', result.data.data.admin)
 
                   router.push(redirect ?? '/account')
                 } else {

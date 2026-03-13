@@ -45,16 +45,8 @@ export default function TrianglesGameInfo () {
       >
         <SwiperSlide>
           <Image
-            src={'https://games-r2.lncvrt.xyz/screenshots/triangles/home.png'}
-            width={960}
-            height={540}
-            alt=''
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/triangles/created-levels.png'
+              'https://archive.org/download/lncvrt-games/screenshots/triangles/home.png'
             }
             width={960}
             height={540}
@@ -64,7 +56,7 @@ export default function TrianglesGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/triangles/created-level-info.png'
+              'https://archive.org/download/lncvrt-games/screenshots/triangles/created-levels.png'
             }
             width={960}
             height={540}
@@ -73,7 +65,19 @@ export default function TrianglesGameInfo () {
         </SwiperSlide>
         <SwiperSlide>
           <Image
-            src={'https://games-r2.lncvrt.xyz/screenshots/triangles/editor.png'}
+            src={
+              'https://archive.org/download/lncvrt-games/screenshots/triangles/created-level-info.png'
+            }
+            width={960}
+            height={540}
+            alt=''
+          />
+        </SwiperSlide>
+        <SwiperSlide>
+          <Image
+            src={
+              'https://archive.org/download/lncvrt-games/screenshots/triangles/editor.png'
+            }
             width={960}
             height={540}
             alt=''

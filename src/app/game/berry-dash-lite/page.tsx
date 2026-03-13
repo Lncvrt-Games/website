@@ -50,7 +50,7 @@ export default function BerryDashLiteGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-lite/playing.png'
+              'https://archive.org/download/lncvrt-games/screenshots/berry-dash-lite/playing.png'
             }
             width={960}
             height={540}
@@ -60,7 +60,7 @@ export default function BerryDashLiteGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-lite/stats.png'
+              'https://archive.org/download/lncvrt-games/screenshots/berry-dash-lite/stats.png'
             }
             width={960}
             height={540}
@@ -71,13 +71,13 @@ export default function BerryDashLiteGameInfo () {
       <p className='text-2xl mt-4 mb-1'>Downloads</p>
       <div className='downloads'>
         <Link
-          href='https://games-r2.lncvrt.xyz/berry-dash-lite/Berry-Dash-Lite-1.0-android.apk'
+          href='https://archive.org/download/lncvrt-games/berry-dash-lite/Berry-Dash-Lite-1.0-android.apk'
           draggable={false}
         >
           Android
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/berry-dash-lite/Berry-Dash-Lite-1.0-ios.ipa'
+          href='https://archive.org/download/lncvrt-games/berry-dash-lite/Berry-Dash-Lite-1.0-ios.ipa'
           draggable={false}
         >
           iOS

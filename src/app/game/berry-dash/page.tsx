@@ -48,16 +48,8 @@ export default function BerryDashGameInfo () {
       >
         <SwiperSlide>
           <Image
-            src={'https://games-r2.lncvrt.xyz/screenshots/berry-dash/home.png'}
-            width={960}
-            height={540}
-            alt=''
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash/mode-select.png'
+              'https://archive.org/download/lncvrt-games/screenshots/berry-dash/home.png'
             }
             width={960}
             height={540}
@@ -67,7 +59,7 @@ export default function BerryDashGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash/playing.png'
+              'https://archive.org/download/lncvrt-games/screenshots/berry-dash/mode-select.png'
             }
             width={960}
             height={540}
@@ -77,25 +69,7 @@ export default function BerryDashGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash/custom.png'
-            }
-            width={960}
-            height={540}
-            alt=''
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Image
-            src={'https://games-r2.lncvrt.xyz/screenshots/berry-dash/stats.png'}
-            width={960}
-            height={540}
-            alt=''
-          />
-        </SwiperSlide>
-        <SwiperSlide>
-          <Image
-            src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash/leaderboards.png'
+              'https://archive.org/download/lncvrt-games/screenshots/berry-dash/playing.png'
             }
             width={960}
             height={540}
@@ -105,7 +79,37 @@ export default function BerryDashGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash/chatroom.png'
+              'https://archive.org/download/lncvrt-games/screenshots/berry-dash/custom.png'
+            }
+            width={960}
+            height={540}
+            alt=''
+          />
+        </SwiperSlide>
+        <SwiperSlide>
+          <Image
+            src={
+              'https://archive.org/download/lncvrt-games/screenshots/berry-dash/stats.png'
+            }
+            width={960}
+            height={540}
+            alt=''
+          />
+        </SwiperSlide>
+        <SwiperSlide>
+          <Image
+            src={
+              'https://archive.org/download/lncvrt-games/screenshots/berry-dash/leaderboards.png'
+            }
+            width={960}
+            height={540}
+            alt=''
+          />
+        </SwiperSlide>
+        <SwiperSlide>
+          <Image
+            src={
+              'https://archive.org/download/lncvrt-games/screenshots/berry-dash/chatroom.png'
             }
             width={960}
             height={540}
@@ -131,13 +135,13 @@ export default function BerryDashGameInfo () {
       <p className='text-2xl my-1'>Downloads</p>
       <div className='downloads'>
         <Link
-          href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-26.1-android.apk'
+          href='https://archive.org/download/lncvrt-games/berry-dash/Berry-Dash-26.1-android.apk'
           draggable={false}
         >
           Android
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-26.1-ios.ipa'
+          href='https://archive.org/download/lncvrt-games/berry-dash/Berry-Dash-26.1-ios.ipa'
           draggable={false}
         >
           iOS
