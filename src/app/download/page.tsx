@@ -90,13 +90,13 @@ export default function DownloadPage () {
             {platform == 'windows' && (
               <>
                 <Link
-                  href={`https://archive.org/download/lncvrt-games/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-win-x64.msi`}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-win-x64.msi`}
                   draggable={false}
                 >
                   Windows 64-bit (x64)
                 </Link>
                 <Link
-                  href={`https://archive.org/download/lncvrt-games/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-win-arm64.msi`}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-win-arm64.msi`}
                   draggable={false}
                 >
                   Windows ARM 64-bit
@@ -106,13 +106,13 @@ export default function DownloadPage () {
             {platform == 'macos' && (
               <>
                 <Link
-                  href={`https://archive.org/download/lncvrt-games/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-macos-arm64.dmg`}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-macos-arm64.dmg`}
                   draggable={false}
                 >
                   macOS Apple Silicon (M1, M2, etc.)
                 </Link>
                 <Link
-                  href={`https://archive.org/download/lncvrt-games/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-macos-x64.dmg`}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-macos-x64.dmg`}
                   draggable={false}
                 >
                   macOS Intel (x64)
@@ -122,13 +122,13 @@ export default function DownloadPage () {
             {platform == 'linux' && (
               <>
                 <Link
-                  href={`https://archive.org/download/lncvrt-games/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-linux.deb`}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-linux.deb`}
                   draggable={false}
                 >
                   Linux Debian/Ubuntu (.deb)
                 </Link>
                 <Link
-                  href={`https://archive.org/download/lncvrt-games/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-linux.rpm`}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher/Lncvrt-Games-Launcher-${version}-linux.rpm`}
                   draggable={false}
                 >
                   Linux Fedora/REHL (.rpm)
