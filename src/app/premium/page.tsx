@@ -6,6 +6,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
   faDownload,
   faGamepad,
+  faMoneyBill,
   faPlus
 } from '@fortawesome/free-solid-svg-icons'
 import { faUser } from '@fortawesome/free-regular-svg-icons'
@@ -71,6 +72,18 @@ export default function PremiumPageHome () {
                 className='bg-(--col4) border border-(--col6) rounded-lg p-2'
               />
               <p className='max-w-80 text-center'>And much, much more!</p>
+            </div>
+            <div className='sub-box flex flex-col gap-2 justify-center items-center'>
+              <FontAwesomeIcon
+                icon={faMoneyBill}
+                width={48}
+                height={48}
+                className='bg-(--col4) border border-(--col6) rounded-lg p-2'
+              />
+              <p className='max-w-80 text-center'>
+                Battle pass, there will be 3 teirs: Basic, Pro and Ultimate. You
+                will need Pro for accounts.
+              </p>
             </div>
           </div>
         </>
