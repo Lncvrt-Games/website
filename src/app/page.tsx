@@ -1,8 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { Metadata } from 'next'
-import { DiscordButton } from '../components/DiscordButton'
-import { AccountButton } from '../components/AccountButton'
 
 export const metadata: Metadata = {
   title: 'Lncvrt Games - Home',
@@ -12,12 +10,15 @@ export const metadata: Metadata = {
 export default function Home () {
   return (
     <div className='box'>
-      <AccountButton />
-      <DiscordButton />
       <p className='text-center text-4xl'>Lncvrt Games</p>
       <p className='text-center text-[18px] mb-4'>
         A collection of games made by Lncvrt and others
       </p>
+      <div className='flex justify-center'>
+        <Link href='/premium' draggable={false} className='button'>
+          INTRODUCING LNCVRT GAMES PREMIUM!
+        </Link>
+      </div>
       <p className='text-center text-xl mt-2'>Main Games</p>
       <div className='games-grid'>
         <Link href='/game/berry-dash' draggable={false}>
@@ -130,8 +131,8 @@ export default function Home () {
         Looking for launcher downloads?
       </p>
       <div className='downloads'>
-        <Link href='/download' draggable={false}>
-          Download for Windows, macOS, or Linux
+        <Link href='/premium' draggable={false}>
+          You need premium for that, buy here!
         </Link>
       </div>
     </div>
