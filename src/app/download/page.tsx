@@ -126,20 +126,53 @@ export default function DownloadPage () {
               </>
             )}
             {platform == 'linux' && (
-              <>
-                <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux.deb`}
-                  draggable={false}
-                >
-                  Linux Debian/Ubuntu (.deb, x64)
-                </Link>
-                <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux.rpm`}
-                  draggable={false}
-                >
-                  Linux Fedora/REHL (.rpm, x64)
-                </Link>
-              </>
+              <div className='flex flex-col gap-2 justify-center items-center'>
+                <p>x64</p>
+                <div className='flex flex-col gap-2'>
+                  <Link
+                    href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.deb`}
+                    draggable={false}
+                  >
+                    Linux Debian/Ubuntu (.deb)
+                  </Link>
+                  <Link
+                    href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.rpm`}
+                    draggable={false}
+                  >
+                    Linux Fedora/REHL (.rpm)
+                  </Link>
+                </div>
+                <p>ARM64</p>
+                <div className='flex flex-col gap-2'>
+                  <Link
+                    href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.deb`}
+                    draggable={false}
+                  >
+                    Linux Debian/Ubuntu (.deb)
+                  </Link>
+                  <Link
+                    href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.rpm`}
+                    draggable={false}
+                  >
+                    Linux Fedora/REHL (.rpm)
+                  </Link>
+                </div>
+                <p>ARM32</p>
+                <div className='flex flex-col gap-2'>
+                  <Link
+                    href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm32.deb`}
+                    draggable={false}
+                  >
+                    Linux Debian/Ubuntu (.deb)
+                  </Link>
+                  <Link
+                    href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm32.rpm`}
+                    draggable={false}
+                  >
+                    Linux Fedora/REHL (.rpm)
+                  </Link>
+                </div>
+              </div>
             )}
           </div>
         ))}
