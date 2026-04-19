@@ -93,19 +93,13 @@ export default function DownloadPage () {
                   href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-x64.msi`}
                   draggable={false}
                 >
-                  Windows 32-bit (x86)
-                </Link>
-                <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-x64.msi`}
-                  draggable={false}
-                >
                   Windows 64-bit (x64)
                 </Link>
                 <Link
                   href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-arm64.msi`}
                   draggable={false}
                 >
-                  Windows ARM 64-bit (arm64)
+                  Windows ARM (arm64)
                 </Link>
               </>
             )}
@@ -152,21 +146,6 @@ export default function DownloadPage () {
                   </Link>
                   <Link
                     href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.rpm`}
-                    draggable={false}
-                  >
-                    Linux Fedora/REHL (.rpm)
-                  </Link>
-                </div>
-                <p>ARM32</p>
-                <div className='flex flex-col gap-2'>
-                  <Link
-                    href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm32.deb`}
-                    draggable={false}
-                  >
-                    Linux Debian/Ubuntu (.deb)
-                  </Link>
-                  <Link
-                    href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm32.rpm`}
                     draggable={false}
                   >
                     Linux Fedora/REHL (.rpm)
