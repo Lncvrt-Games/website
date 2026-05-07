@@ -2,7 +2,7 @@
 
 import { BackButton } from '@/components/BackButton'
 import { DiscordButton } from '@/components/DiscordButton'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { Suspense, useCallback, useEffect, useRef, useState } from 'react'
 import { BirdColor } from '../chatroom/page'
 import axios from 'axios'
 import { GetIconForUser } from '@/util/bd'
@@ -80,7 +80,7 @@ export function calculateLevel (xp: bigint): number {
   return Math.floor(level) + 1
 }
 
-export default function BerryDashLeaderboards () {
+function BerryDashLeaderboardsSuspence () {
   const [selected, setSelected] = useState<number>(-1)
   const [selectedBerryOption, setSelectedBerryOption] = useState<number>(0)
   const [gettingEntries, setGettingEntries] = useState<boolean>(false)
@@ -275,5 +275,15 @@ export default function BerryDashLeaderboards () {
         </>
       )}
     </div>
+  )
+}
+
+export default function BerryDashLeaderboards () {
+  return (
+    <Suspense
+      fallback={<p className='px-8 -mt-2 -mb-2 text-center'>Loading...</p>}
+    >
+      <BerryDashLeaderboardsSuspence />
+    </Suspense>
   )
 }

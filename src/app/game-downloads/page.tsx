@@ -88,7 +88,7 @@ export default function GameDownloadsPage () {
       <DiscordButton />
       <p className='text-center text-2xl sm:text-4xl'>Game Downloads</p>
       <p className='text-center text-sm sm:text-[18px] mb-2'>
-        The launcher's download sources, in a website!
+        The launcher&apos;s download sources, in a website!
       </p>
       {versionManifest == 0 || versionManifest == -1 ? (
         <p className='text-center'>
