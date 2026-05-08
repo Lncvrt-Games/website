@@ -21,6 +21,7 @@ export function BackButton ({
           href={href}
           className='top-button absolute -top-4 -left-4'
           ref={refLink}
+          draggable={false}
         >
           <FontAwesomeIcon icon={faArrowLeft} />
         </Link>
@@ -30,6 +31,7 @@ export function BackButton ({
           onClick={onClick}
           className='top-button absolute -top-4 -left-4'
           ref={refButton}
+          draggable={false}
         >
           <FontAwesomeIcon icon={faArrowLeft} />
         </button>

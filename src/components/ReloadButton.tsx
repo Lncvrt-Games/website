@@ -8,6 +8,7 @@ export function ReloadButton ({ action }: { action: () => void }) {
         <button
           className='top-button absolute -top-4 -right-4'
           onClick={action}
+          draggable={false}
         >
           <FontAwesomeIcon icon={faArrowsRotate} />
         </button>

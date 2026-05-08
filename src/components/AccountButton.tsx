@@ -6,7 +6,11 @@ export function AccountButton () {
   return (
     <>
       <div className='relative'>
-        <Link href='/account' className='top-button absolute -top-4 -left-4'>
+        <Link
+          href='/account'
+          className='top-button absolute -top-4 -left-4'
+          draggable={false}
+        >
           <FontAwesomeIcon icon={faUser} />
         </Link>
       </div>

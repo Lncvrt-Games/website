@@ -15,6 +15,7 @@ export function HomeButton ({
           href='/'
           className='top-button absolute -top-4 -left-4'
           ref={refLink}
+          draggable={false}
         >
           <FontAwesomeIcon icon={faHome} />
         </Link>

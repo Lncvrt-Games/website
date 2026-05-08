@@ -9,6 +9,7 @@ export function DiscordButton ({ href }: { href?: string }) {
         <Link
           href={href ?? '/discord'}
           className='top-button absolute -top-4 -right-4'
+          draggable={false}
         >
           <FontAwesomeIcon icon={faDiscord} />
         </Link>
