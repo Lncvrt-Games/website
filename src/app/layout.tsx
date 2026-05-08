@@ -23,7 +23,11 @@ function Layout ({
   return (
     <html
       lang='en'
-      className={params.get('launcher') ? roboto.className : lexend.className}
+      className={
+        params.get('launcher')
+          ? roboto.className + ' text-white'
+          : lexend.className + ' text-[rgb(200,200,250)]'
+      }
     >
       <head>
         <link

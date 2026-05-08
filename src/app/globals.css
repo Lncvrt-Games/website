@@ -57,7 +57,7 @@
 }
 
 body {
-  @apply bg-(--col0) text-white select-none flex items-center justify-center min-h-screen;
+  @apply bg-(--col0) select-none flex items-center justify-center min-h-screen;
 }
 
 .box {
