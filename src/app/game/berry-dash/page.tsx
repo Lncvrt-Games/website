@@ -115,34 +115,34 @@ export default function BerryDashGameInfo () {
       </Swiper>
       <p className='text-2xl mt-4 mb-1'>Stuff you can do in the browser</p>
       <div className='downloads'>
-        <Link href='/game/berry-dash/icon-marketplace' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash/icon-marketplace'>
           View the Icon Marketplace! (can upload too)
         </Link>
-        <Link href='/game/berry-dash/splash' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash/splash'>
           View the Splash Texts! (can submit too)
         </Link>
-        <Link href='/game/berry-dash/chatroom' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash/chatroom'>
           View & interact with the Chatroom!
         </Link>
-        <Link href='/game/berry-dash/leaderboards' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash/leaderboards'>
           View the Leaderboards!
         </Link>
       </div>
       <p className='text-2xl my-1'>Downloads</p>
       <div className='downloads'>
         <Link
-          href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-26.1-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-26.1-android.apk'
         >
           Android
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-26.1-ios.ipa'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/berry-dash/Berry-Dash-26.1-ios.ipa'
         >
           iOS
         </Link>
-        <Link href='/download' draggable={false}>
+        <Link draggable={false} href='/download'>
           Windows, macOS, or Linux
         </Link>
       </div>

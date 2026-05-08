@@ -128,6 +128,7 @@ export default function GameDownloadsPage () {
                   <div className='flex flex-row flex-wrap gap-2 justify-center'>
                     {Object.entries(v.downloads).map(([key, value]) => (
                       <button
+                        draggable={false}
                         key={v.game + '-' + v.id + '-' + key}
                         className='text-sm sm:text-base'
                         onClick={async e => {

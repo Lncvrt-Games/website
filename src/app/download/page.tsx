@@ -90,14 +90,14 @@ export default function DownloadPage () {
             {platform == 'windows' && (
               <>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-x64.msi`}
                   draggable={false}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-x64.msi`}
                 >
                   Windows 64-bit (x64)
                 </Link>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-arm64.msi`}
                   draggable={false}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-arm64.msi`}
                 >
                   Windows ARM (arm64)
                 </Link>
@@ -106,14 +106,14 @@ export default function DownloadPage () {
             {platform == 'macos' && (
               <>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-macos-arm64.dmg`}
                   draggable={false}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-macos-arm64.dmg`}
                 >
                   macOS Apple Silicon (M1, M2, etc.)
                 </Link>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-macos-x64.dmg`}
                   draggable={false}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-macos-x64.dmg`}
                 >
                   macOS Intel (x64)
                 </Link>
@@ -122,26 +122,26 @@ export default function DownloadPage () {
             {platform == 'linux' && (
               <>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.deb`}
                   draggable={false}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.deb`}
                 >
                   Linux Debian-based (.deb, x64)
                 </Link>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.deb`}
                   draggable={false}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.deb`}
                 >
                   Linux Debian-based (.deb, arm64)
                 </Link>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.rpm`}
                   draggable={false}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.rpm`}
                 >
                   Linux Redhat-based (.rpm, x64)
                 </Link>
                 <Link
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.rpm`}
                   draggable={false}
+                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.rpm`}
                 >
                   Linux Redhat-based (.deb, arm64)
                 </Link>
@@ -156,7 +156,10 @@ export default function DownloadPage () {
       ) && (
         <p className='mt-2 text-center'>
           Mobile releases can be found at the bottom of a games page here{' '}
-          <Link href='/'>here</Link>.
+          <Link draggable={false} href='/'>
+            here
+          </Link>
+          .
         </p>
       )}
     </div>

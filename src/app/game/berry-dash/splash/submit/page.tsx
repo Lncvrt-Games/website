@@ -113,7 +113,9 @@ export default function BerryDashSubmitSplash () {
                 onChange={e => setText(e.target.value)}
                 required
               />
-              <button type='submit'>Submit</button>
+              <button draggable={false} type='submit'>
+                Submit
+              </button>
             </form>
           ) : (
             (result == 1 || result == 2) && (

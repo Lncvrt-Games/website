@@ -92,7 +92,9 @@ export default function AccountChangeUsernamePage () {
             onChange={e => setNewUsername(e.target.value)}
             required
           />
-          <button type='submit'>Change Username</button>
+          <button draggable={false} type='submit'>
+            Change Username
+          </button>
         </form>
       )}
     </div>

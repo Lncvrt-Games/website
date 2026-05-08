@@ -18,20 +18,20 @@ export function BackButton ({
     <div className='relative'>
       {href && (
         <Link
+          draggable={false}
           href={href}
           className='top-button absolute -top-4 -left-4'
           ref={refLink}
-          draggable={false}
         >
           <FontAwesomeIcon icon={faArrowLeft} />
         </Link>
       )}
       {onClick && (
         <button
+          draggable={false}
           onClick={onClick}
           className='top-button absolute -top-4 -left-4'
           ref={refButton}
-          draggable={false}
         >
           <FontAwesomeIcon icon={faArrowLeft} />
         </button>

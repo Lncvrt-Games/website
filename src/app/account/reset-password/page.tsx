@@ -123,7 +123,9 @@ function AccountResetPasswordForm ({ codeParam }: { codeParam: string }) {
                 onChange={e => setRetypeNewPassword(e.target.value)}
                 required
               />
-              <button type='submit'>Update password</button>
+              <button draggable={false} type='submit'>
+                Update password
+              </button>
             </form>
           ) : (
             result == 1 && (

@@ -36,10 +36,10 @@ export default function XPSGame () {
       </p>
       <p className='text-2xl my-1'>Downloads</p>
       <div className='downloads'>
-        <Link href='/game/xps/downloads' draggable={false}>
+        <Link draggable={false} href='/game/xps/downloads'>
           Android
         </Link>
-        <Link href='/download' draggable={false}>
+        <Link draggable={false} href='/download'>
           Windows, macOS, or Linux
         </Link>
       </div>

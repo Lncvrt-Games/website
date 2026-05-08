@@ -74,7 +74,6 @@ export default function BerryDashIconMarketplace () {
                   }
                   width={96}
                   height={96}
-                  draggable={false}
                   alt=''
                   className='pointer-events-none'
                 />

@@ -7,9 +7,9 @@ export function UploadButton ({ href }: { href: string }) {
     <>
       <div className='relative'>
         <Link
+          draggable={false}
           href={href}
           className='top-button absolute -top-4 right-8'
-          draggable={false}
         >
           <FontAwesomeIcon icon={faUpload} />
         </Link>

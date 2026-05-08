@@ -105,7 +105,9 @@ export default function AccountForgotPasswordPage () {
                 onChange={e => setEmail(e.target.value)}
                 required
               />
-              <button type='submit'>Send email</button>
+              <button draggable={false} type='submit'>
+                Send email
+              </button>
             </form>
           ) : (
             (result == 1 || result == 2) && (

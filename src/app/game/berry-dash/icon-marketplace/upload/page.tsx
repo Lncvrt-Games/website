@@ -170,7 +170,9 @@ export default function BerryDashSubmitIcon () {
                 onChange={e => setPrice(Number(e.target.value))}
                 required
               />
-              <button type='submit'>Upload!</button>
+              <button draggable={false} type='submit'>
+                Upload!
+              </button>
               <div className='mt-4'>
                 <p className='text-center mb-1 text-xl'>Preview:</p>
                 <div className='sub-box2 text-center'>
@@ -179,7 +181,6 @@ export default function BerryDashSubmitIcon () {
                       src={preview ?? undefined}
                       width={96}
                       height={96}
-                      draggable={false}
                       className='pointer-events-none'
                     />
                   </div>

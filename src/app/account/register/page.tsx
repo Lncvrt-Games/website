@@ -158,12 +158,14 @@ export default function AccountRegisterPage () {
                   onChange={e => setRetypePassword(e.target.value)}
                   required
                 />
-                <button type='submit'>Register</button>
+                <button draggable={false} type='submit'>
+                  Register
+                </button>
               </form>
               <div className='flex justify-center flex-col mt-6 text-center'>
                 <Link
-                  href='/account/login'
                   draggable={false}
+                  href='/account/login'
                   className='button'
                 >
                   Already have an account?

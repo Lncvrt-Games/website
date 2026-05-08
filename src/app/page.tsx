@@ -20,22 +20,20 @@ export default function Home () {
       </p>
       <p className='text-center text-xl mt-2'>Main Games</p>
       <div className='games-grid'>
-        <Link href='/game/berry-dash' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash'>
           <Image
             src={'https://games-r2.lncvrt.xyz/icons/berry-dash.png'}
             width={64}
             height={64}
-            draggable={false}
             alt=''
           />
           <span>Berry Dash</span>
         </Link>
-        <Link href='/game/triangles' draggable={false}>
+        <Link draggable={false} href='/game/triangles'>
           <Image
             src={'https://games-r2.lncvrt.xyz/icons/triangles.png'}
             width={64}
             height={64}
-            draggable={false}
             alt=''
           />
           <span>Triangles</span>
@@ -43,22 +41,20 @@ export default function Home () {
       </div>
       <p className='text-center text-xl mt-2'>Spinoffs</p>
       <div className='games-grid'>
-        <Link href='/game/berry-dash-lite' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash-lite'>
           <Image
             src={'https://games-r2.lncvrt.xyz/icons/berry-dash-lite.png'}
             width={64}
             height={64}
-            draggable={false}
             alt=''
           />
           <span>Berry Dash Lite</span>
         </Link>
-        <Link href='/game/berry-dash-with-guns' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash-with-guns'>
           <Image
             src={'https://games-r2.lncvrt.xyz/icons/berry-dash-with-guns.png'}
             width={64}
             height={64}
-            draggable={false}
             alt=''
           />
           <span>Berry Dash with Guns</span>
@@ -66,12 +62,11 @@ export default function Home () {
       </div>
       <p className='text-center text-xl mt-2'>GDPS&apos;s</p>
       <div className='games-grid'>
-        <Link href='/game/xps' draggable={false}>
+        <Link draggable={false} href='/game/xps'>
           <Image
             src={'https://cdn.lncvrt.xyz/xps/square.png'}
             width={64}
             height={64}
-            draggable={false}
             alt=''
           />
           <span>XPS</span>
@@ -81,46 +76,42 @@ export default function Home () {
         Non-official but Verified games
       </p>
       <div className='games-grid'>
-        <Link href='/game/berry-dash-custom' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash-custom'>
           <Image
             src={'https://games-r2.lncvrt.xyz/icons/berry-dash-custom.png'}
             width={64}
             height={64}
-            draggable={false}
             alt=''
           />
           <span>Berry Dash Custom</span>
         </Link>
-        <Link href='/game/berry-dash-godot-remake' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash-godot-remake'>
           <Image
             src={
               'https://games-r2.lncvrt.xyz/icons/berry-dash-godot-remake.png'
             }
             width={64}
             height={64}
-            draggable={false}
             alt=''
           />
           <span>Berry Dash Godot Remake</span>
         </Link>
-        <Link href='/game/berry-dash-with-guns-custom' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash-with-guns-custom'>
           <Image
             src={
               'https://games-r2.lncvrt.xyz/icons/berry-dash-with-guns-custom.png'
             }
             width={64}
             height={64}
-            draggable={false}
             alt=''
           />
           <span>Berry Dash with Guns Custom</span>
         </Link>
-        <Link href='/game/berry-dash-ultimate' draggable={false}>
+        <Link draggable={false} href='/game/berry-dash-ultimate'>
           <Image
             src={'https://games-r2.lncvrt.xyz/icons/berry-dash-ultimate.png'}
             width={64}
             height={64}
-            draggable={false}
             alt=''
           />
           <span>Berry Dash Ultimate</span>
@@ -130,7 +121,7 @@ export default function Home () {
         Looking for launcher downloads?
       </p>
       <div className='downloads'>
-        <Link href='/download' draggable={false}>
+        <Link draggable={false} href='/download'>
           Download for Windows, macOS, or Linux
         </Link>
       </div>

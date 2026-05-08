@@ -28,84 +28,84 @@ export default function XPSGameDownloads () {
       <p className='px-10 -my-2 mb-4 text-3xl'>Xytriza&apos;s GDPS Downloads</p>
       <div className='downloads lg:max-w-[60vw] md:max-w-[80vw] flex-col'>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-2.2-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-2.2-1.0.0-android.apk'
         >
           Android: XPS 2.2
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-2.1-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-2.1-1.0.0-android.apk'
         >
           Android: XPS 2.1
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-2.0-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-2.0-1.0.0-android.apk'
         >
           Android: XPS 2.0
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.9-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-1.9-1.0.0-android.apk'
         >
           Android: XPS 1.9
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.8-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-1.8-1.0.0-android.apk'
         >
           Android: XPS 1.8
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.7-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-1.7-1.0.0-android.apk'
         >
           Android: XPS 1.7
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.6-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-1.6-1.0.0-android.apk'
         >
           Android: XPS 1.6
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.5-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-1.5-1.0.0-android.apk'
         >
           Android: XPS 1.5
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.4-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-1.4-1.0.0-android.apk'
         >
           Android: XPS 1.4
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.3-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-1.3-1.0.0-android.apk'
         >
           Android: XPS 1.3
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.2-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-1.2-1.0.0-android.apk'
         >
           Android: XPS 1.2
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.1-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-1.1-1.0.0-android.apk'
         >
           Android: XPS 1.1
         </Link>
         <Link
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.0-1.0.0-android.apk'
           draggable={false}
+          href='https://games-r2.lncvrt.xyz/xps/XPS-1.0-1.0.0-android.apk'
         >
           Android: XPS 1.0
         </Link>
-        <Link href='/download' draggable={false}>
+        <Link draggable={false} href='/download'>
           Windows, macOS, or Linux
         </Link>
       </div>

@@ -182,13 +182,25 @@ function BerryDashLeaderboardsSuspence () {
         <>
           <p className='text-center mt-4 text-xl'>Select a Leaderboard</p>
           <div className='flex flex-col gap-2 mt-4 items-center justify-center'>
-            <button onClick={() => setSelected(0)}>Score Leaderboard</button>
-            <button onClick={() => setSelected(1)}>Berry Leaderboard</button>
-            <button onClick={() => setSelected(2)}>Coins Leaderboard</button>
-            <button onClick={() => setSelected(3)}>Level Leaderboard</button>
-            <button onClick={() => setSelected(4)}>Total XP Leaderboard</button>
-            <button onClick={() => setSelected(5)}>Legacy Leaderboard</button>
-            <button onClick={() => setSelected(6)}>
+            <button draggable={false} onClick={() => setSelected(0)}>
+              Score Leaderboard
+            </button>
+            <button draggable={false} onClick={() => setSelected(1)}>
+              Berry Leaderboard
+            </button>
+            <button draggable={false} onClick={() => setSelected(2)}>
+              Coins Leaderboard
+            </button>
+            <button draggable={false} onClick={() => setSelected(3)}>
+              Level Leaderboard
+            </button>
+            <button draggable={false} onClick={() => setSelected(4)}>
+              Total XP Leaderboard
+            </button>
+            <button draggable={false} onClick={() => setSelected(5)}>
+              Legacy Leaderboard
+            </button>
+            <button draggable={false} onClick={() => setSelected(6)}>
               Total Berries Leaderboard
             </button>
           </div>

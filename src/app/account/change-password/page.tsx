@@ -108,7 +108,9 @@ export default function AccountChangePasswordPage () {
             onChange={e => setRetypeNewPassword(e.target.value)}
             required
           />
-          <button type='submit'>Change Password</button>
+          <button draggable={false} type='submit'>
+            Change Password
+          </button>
         </form>
       )}
     </div>

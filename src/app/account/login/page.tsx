@@ -124,7 +124,9 @@ function AccountLoginForm ({ redirect }: { redirect: string | null }) {
               onChange={e => setPassword(e.target.value)}
               required
             />
-            <button type='submit'>Login</button>
+            <button draggable={false} type='submit'>
+              Login
+            </button>
           </form>
           <p
             className='my-2 w-60 whitespace-normal text-center text-sm'
@@ -139,20 +141,20 @@ function AccountLoginForm ({ redirect }: { redirect: string | null }) {
             hidden={alreadyLoggedIn}
           >
             <Link
-              href='/account/forgot-username'
               draggable={false}
+              href='/account/forgot-username'
               className='button'
             >
               Forgot username?
             </Link>
             <Link
-              href='/account/forgot-password'
               draggable={false}
+              href='/account/forgot-password'
               className='button'
             >
               Forgot password?
             </Link>
-            <Link href='/account/register' draggable={false} className='button'>
+            <Link draggable={false} href='/account/register' className='button'>
               Don&apos;t have an account?
             </Link>
           </div>

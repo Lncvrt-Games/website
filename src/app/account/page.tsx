@@ -44,30 +44,30 @@ export default function AccountPage () {
           </p>
           <div className='flex justify-center flex-col gap-2 mt-4 text-center'>
             <Link
-              href='/account/change-username'
               draggable={false}
+              href='/account/change-username'
               className='button'
             >
               Change username
             </Link>
             <Link
-              href='/account/change-password'
               draggable={false}
+              href='/account/change-password'
               className='button'
             >
               Change password
             </Link>
-            <Link href='/account/login' draggable={false} className='button'>
+            <Link draggable={false} href='/account/login' className='button'>
               Refresh login
             </Link>
             <button
+              draggable={false}
               onClick={() => {
                 unsetCookie('accountToken')
                 unsetCookie('accountUsername')
                 unsetCookie('accountId')
                 router.push('/account/login')
               }}
-              draggable={false}
             >
               Logout
             </button>

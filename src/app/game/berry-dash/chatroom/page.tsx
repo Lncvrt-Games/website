@@ -292,7 +292,9 @@ export default function BerryDashChatroom () {
                 value={input}
                 onChange={e => setInput(e.target.value)}
               ></input>
-              <button className='-mr-4'>{!editing ? 'Send' : 'Edit'}</button>
+              <button draggable={false} className='-mr-4'>
+                {!editing ? 'Send' : 'Edit'}
+              </button>
             </form>
           ) : (
             <p className='text-center -mb-4 mt-6'>

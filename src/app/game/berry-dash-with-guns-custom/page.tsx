@@ -79,7 +79,7 @@ export default function BerryDashWithGunsCustomGameInfo () {
       </Swiper>
       <p className='text-2xl mt-4 mb-1'>Downloads</p>
       <div className='downloads'>
-        <Link href='/download' draggable={false}>
+        <Link draggable={false} href='/download'>
           Windows, macOS, or Linux
         </Link>
       </div>
