@@ -107,15 +107,6 @@ export default function Home () {
           />
           <span>Berry Dash with Guns Custom</span>
         </Link>
-        <Link draggable={false} href='/game/berry-dash-ultimate'>
-          <Image
-            src={'https://games-r2.lncvrt.xyz/icons/berry-dash-ultimate.png'}
-            width={64}
-            height={64}
-            alt=''
-          />
-          <span>Berry Dash Ultimate</span>
-        </Link>
       </div>
       <p className='text-2xl mt-4 mb-1 text-center'>
         Looking for launcher downloads?
