@@ -9,6 +9,7 @@ import { formatHumanTime } from '@/util/time'
 import { faPencil, faTrashCan } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import Image from 'next/image'
+import { useSearchParams } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 
 interface WSMessage {
@@ -43,6 +44,7 @@ export default function BerryDashChatroom () {
   const [messages, setMessages] = useState<Message[]>([])
   const [ws, setWs] = useState<WebSocket | null>(null)
   const backButtonRef = useRef<HTMLAnchorElement>(null)
+  const params = useSearchParams()
 
   const messagesDiv = useRef<HTMLDivElement>(null)
   const [input, setInput] = useState<string>('')
@@ -50,7 +52,7 @@ export default function BerryDashChatroom () {
   useEffect(() => {
     document.title = 'Lncvrt Games - Chatroom'
 
-    const token = getCookie('accountToken', '-1')
+    const token = params.get('accountToken') ?? getCookie('accountToken', '-1')
     if (token !== '-1') {
       setTimeout(() => setLoggedIn(true), 0)
       setTimeout(() => setToken(token), 0)
@@ -108,7 +110,7 @@ export default function BerryDashChatroom () {
     return () => {
       socket.close()
     }
-  }, [])
+  }, [params])
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -129,8 +131,12 @@ export default function BerryDashChatroom () {
 
   return (
     <div className='box'>
-      <BackButton href='/game/berry-dash' refLink={backButtonRef} />
-      <DiscordButton />
+      {!params.get('launcher') && (
+        <>
+          <BackButton href='/game/berry-dash' refLink={backButtonRef} />
+          <DiscordButton />
+        </>
+      )}
       <p className='px-8 mb-4 -mt-2 text-center text-2xl'>
         Berry Dash Chatroom
       </p>
@@ -167,7 +173,10 @@ export default function BerryDashChatroom () {
                     className='pointer-events-none scale-x-[-1]'
                   />
                   <div>
-                    {item.userId == Number(getCookie('accountId', '-1')) && (
+                    {item.userId ==
+                      Number(
+                        params.get('accountId') ?? getCookie('accountId', '-1')
+                      ) && (
                       <div className='relative'>
                         <div
                           className='actionbutton mr-5'
