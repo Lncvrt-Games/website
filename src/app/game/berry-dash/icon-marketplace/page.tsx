@@ -65,7 +65,7 @@ export default function BerryDashIconMarketplace () {
         ) : (
           response.map(icon => (
             <div className='sub-box2' key={icon.id}>
-              <div className='bg-(--col8) rounded-md w-fit h-fit p-2 mx-auto'>
+              <div className='bg-(--col7) rounded-md w-fit h-fit p-2 mx-auto'>
                 <Image
                   src={
                     '/api/berrydash/icon-marketplace/icon?id=' +
