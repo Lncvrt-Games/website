@@ -6,6 +6,7 @@ import { DiscordButton } from '../../components/DiscordButton'
 import { useEffect, useRef, useState } from 'react'
 import axios from 'axios'
 import { UAParser } from 'ua-parser-js'
+import Dropdown from '@/components/Dropdown'
 
 export default function DownloadPage () {
   const [platform, setPlatform] = useState<string>('')
@@ -67,18 +68,17 @@ export default function DownloadPage () {
         The official downloads for Lncvrt Games Launcher
       </p>
       <div className='flex justify-center'>
-        <select
+        <Dropdown
           value={platform}
-          onChange={e => setPlatform(e.target.value)}
-          className=''
-        >
-          <option value=''>Select platform</option>
-          <option value='windows'>Windows</option>
-          <option value='macos'>macOS</option>
-          <option value='linux'>Linux</option>
-          <option value='android'>Android</option>
-          <option value='ios'>iOS</option>
-        </select>
+          options={[
+            { label: 'Windows', value: 'windows' },
+            { label: 'macOS', value: 'macos' },
+            { label: 'Linux', value: 'linux' },
+            { label: 'Android', value: 'android' },
+            { label: 'iOS', value: 'ios' }
+          ]}
+          onChange={val => setPlatform(String(val))}
+        />
       </div>
       {(platform == 'windows' || platform == 'macos' || platform == 'linux') &&
         (version === null || version === -1 ? (

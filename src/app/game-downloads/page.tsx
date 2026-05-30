@@ -4,6 +4,7 @@ import { HomeButton } from '../../components/HomeButton'
 import { DiscordButton } from '../../components/DiscordButton'
 import { useEffect, useRef, useState } from 'react'
 import axios from 'axios'
+import Dropdown from '@/components/Dropdown'
 
 interface Version {
   id: string
@@ -98,19 +99,19 @@ export default function GameDownloadsPage () {
         <>
           <div>
             <p className='text-center'>Game Filter</p>
-            <div className='flex justify-center mb-4'>
-              <select
-                className='w-full max-w-xs'
-                value={game}
-                onChange={e => setGame(Number(e.target.value))}
-              >
-                <option value='-1'>Off</option>
-                {versionManifest.games.map(g => (
-                  <option key={g.id} value={g.id}>
-                    {g.name}
-                  </option>
-                ))}
-              </select>
+            <div className='flex justify-center mb-2'>
+              <Dropdown
+                value={String(game)}
+                options={[
+                  { label: 'Off', value: '-1' },
+                  ...versionManifest.games.map(g => ({
+                    label: g.name,
+                    value: String(g.id)
+                  }))
+                ]}
+                onChange={val => setGame(Number(val))}
+                width={240}
+              />
             </div>
           </div>
           <div className='flex flex-col gap-2'>

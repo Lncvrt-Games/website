@@ -9,6 +9,7 @@ import axios from 'axios'
 import { GetIconForUser } from '@/util/bd'
 import Image from 'next/image'
 import { useSearchParams } from 'next/navigation'
+import Dropdown from '@/components/Dropdown'
 
 interface BaseEntry {
   id: number
@@ -267,22 +268,22 @@ function BerryDashLeaderboardsSuspence () {
             })}
           </div>
           {selected == 1 && (
-            <div className='flex justify-center'>
-              <select
-                value={selectedBerryOption}
-                onChange={e => setSelectedBerryOption(Number(e.target.value))}
-                className='-my-4 mt-2'
-              >
-                <option value='0'>Normal Berry</option>
-                <option value='1'>Poison Berry</option>
-                <option value='2'>Slow Berry</option>
-                <option value='3'>Ultra Berry</option>
-                <option value='4'>Speedy Berry</option>
-                <option value='5'>Coin Berry</option>
-                <option value='6'>Random Berry</option>
-                <option value='7'>Anti Berry</option>
-                <option value='8'>Golden Berry</option>
-              </select>
+            <div className='flex justify-center -mb-4 mt-2'>
+              <Dropdown
+                value={String(selectedBerryOption)}
+                options={[
+                  { label: 'Normal Berry', value: '0' },
+                  { label: 'Poison Berry', value: '1' },
+                  { label: 'Slow Berry', value: '2' },
+                  { label: 'Ultra Berry', value: '3' },
+                  { label: 'Speedy Berry', value: '4' },
+                  { label: 'Coin Berry', value: '5' },
+                  { label: 'Random Berry', value: '6' },
+                  { label: 'Anti Berry', value: '7' },
+                  { label: 'Golden Berry', value: '8' }
+                ]}
+                onChange={val => setSelectedBerryOption(Number(val))}
+              />
             </div>
           )}
         </>
