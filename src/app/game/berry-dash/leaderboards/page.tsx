@@ -1,5 +1,6 @@
 'use client'
 
+import './styles.css'
 import { BackButton } from '@/components/BackButton'
 import { DiscordButton } from '@/components/DiscordButton'
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react'
@@ -215,7 +216,7 @@ function BerryDashLeaderboardsSuspence () {
               return (
                 <div
                   key={item.id}
-                  className='flex justify-between items-center'
+                  className='leaderboard-entry flex justify-between items-center'
                 >
                   <div className='flex items-center gap-1'>
                     <Image

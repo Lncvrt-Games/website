@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.leaderboard-entry {
+  @apply rounded-lg text-lg px-1 py-0.5 transition-colors bg-(--col2) hover:bg-(--col3) border border-(--col4) hover:border-(--col5) cursor-pointer;
+}
