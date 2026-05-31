@@ -64,6 +64,16 @@ export default function BerryDashChatroom () {
       setConnected(true)
       socket.send(
         JSON.stringify({
+          type: 'connected_with_current_scene',
+          sceneName: 'ChatroomMenu',
+          Requester: 'BerryDashClient',
+          ClientVersion: '26.1',
+          ClientPlatform: 'OSXPlayer',
+          timestamp: Date.now()
+        })
+      )
+      socket.send(
+        JSON.stringify({
           type: 'info_request',
           kind: 'chatroom_messages',
           timestamp: Date.now()
