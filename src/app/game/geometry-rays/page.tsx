@@ -73,7 +73,13 @@ export default function GeometryRaysGameInfo () {
           />
         </SwiperSlide>
       </Swiper>
-      <p className='text-2xl mt-4 mb-1'>Links</p>
+      <p className='text-2xl mt-4 mb-1'>Stuff you can do in the browser</p>
+      <div className='downloads'>
+        <Link draggable={false} href='/game/geometry-rays/chatroom'>
+          View the Chatroom!
+        </Link>
+      </div>
+      <p className='text-2xl mt-4 mb-1'>Other Links</p>
       <div className='downloads'>
         <Link
           draggable={false}
