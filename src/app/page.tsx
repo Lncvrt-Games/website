@@ -107,6 +107,15 @@ export default function Home () {
           />
           <span>Berry Dash with Guns Custom</span>
         </Link>
+        <Link draggable={false} href='/game/geometry-rays'>
+          <Image
+            src={'https://games-r2.lncvrt.xyz/icons/geometry-rays.png'}
+            width={64}
+            height={64}
+            alt=''
+          />
+          <span>Geometry Rays</span>
+        </Link>
       </div>
       <p className='text-2xl mt-4 mb-1 text-center'>
         Looking for launcher downloads?
