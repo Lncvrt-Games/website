@@ -103,7 +103,7 @@ img {
 
 .swiper-button-next svg,
 .swiper-button-prev svg {
-  @apply text-white;
+  @apply text-[rgb(200,200,250)];
 }
 
 .downloads {
