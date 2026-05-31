@@ -160,7 +160,7 @@ export default function BerryDashChatroom () {
           >
             {messages.map(item => {
               return (
-                <div key={item.id} className='sub-box2 flex flex-row gap-1'>
+                <div key={item.id} className='message sub-box2'>
                   <Image
                     src={
                       !item.customIcon

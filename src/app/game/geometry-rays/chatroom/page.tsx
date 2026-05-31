@@ -1,6 +1,6 @@
 'use client'
 
-import './styles.css'
+import '../../berry-dash/chatroom/styles.css'
 import { BackButton } from '@/components/BackButton'
 import { DiscordButton } from '@/components/DiscordButton'
 import axios from 'axios'
@@ -99,7 +99,7 @@ export default function GeometryRaysChatroom () {
         >
           {messages.map((item, i) => {
             return (
-              <div key={i} className='sub-box2 flex flex-row gap-1'>
+              <div key={i} className='message sub-box2'>
                 <div>
                   <p>{item.username}</p>
                   <p className='w-240 max-w-[calc(100vw-136px)] truncate select-text'>
