@@ -50,7 +50,7 @@ export default function BerryDashChatroom () {
   const [input, setInput] = useState<string>('')
 
   useEffect(() => {
-    document.title = 'Lncvrt Games - Chatroom'
+    document.title = 'Lncvrt Games - Berry Dash Chatroom'
 
     const token = params.get('accountToken') ?? getCookie('accountToken', '-1')
     if (token !== '-1') {
@@ -113,15 +113,17 @@ export default function BerryDashChatroom () {
   }, [params])
 
   useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        backButtonRef.current?.click()
+    if (!params.get('launcher')) {
+      const handleKeyDown = (e: KeyboardEvent) => {
+        if (e.key === 'Escape') {
+          backButtonRef.current?.click()
+        }
       }
-    }
 
-    window.addEventListener('keydown', handleKeyDown)
-    return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [])
+      window.addEventListener('keydown', handleKeyDown)
+      return () => window.removeEventListener('keydown', handleKeyDown)
+    }
+  }, [params])
 
   useEffect(() => {
     if (messagesDiv.current) {

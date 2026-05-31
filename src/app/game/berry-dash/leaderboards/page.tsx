@@ -144,16 +144,18 @@ function BerryDashLeaderboardsSuspence () {
   useEffect(() => {
     document.title = 'Lncvrt Games - Berry Dash Leaderboards'
 
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        backButtonRef.current?.click()
-        backButtonRef2.current?.click()
+    if (!params.get('launcher')) {
+      const handleKeyDown = (e: KeyboardEvent) => {
+        if (e.key === 'Escape') {
+          backButtonRef.current?.click()
+          backButtonRef2.current?.click()
+        }
       }
-    }
 
-    window.addEventListener('keydown', handleKeyDown)
-    return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [])
+      window.addEventListener('keydown', handleKeyDown)
+      return () => window.removeEventListener('keydown', handleKeyDown)
+    }
+  }, [params])
 
   useEffect(() => {
     if (selected != -1) setTimeout(() => Refresh(), 0)

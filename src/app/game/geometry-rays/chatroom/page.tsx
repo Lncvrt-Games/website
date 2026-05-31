@@ -49,7 +49,7 @@ export default function GeometryRaysChatroom () {
   }
 
   useEffect(() => {
-    document.title = 'Lncvrt Games - Chatroom'
+    document.title = 'Lncvrt Games - Geometry Rays Chatroom'
 
     setTimeout(async () => await refresh(), 0)
 
@@ -63,15 +63,17 @@ export default function GeometryRaysChatroom () {
   }, [params])
 
   useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        backButtonRef.current?.click()
+    if (!params.get('launcher')) {
+      const handleKeyDown = (e: KeyboardEvent) => {
+        if (e.key === 'Escape') {
+          backButtonRef.current?.click()
+        }
       }
-    }
 
-    window.addEventListener('keydown', handleKeyDown)
-    return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [])
+      window.addEventListener('keydown', handleKeyDown)
+      return () => window.removeEventListener('keydown', handleKeyDown)
+    }
+  }, [params])
 
   useEffect(() => {
     if (messagesDiv.current) {
