@@ -46,7 +46,7 @@ export default function BerryDashGodotRemakeGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-godot-remake/home.png'
+              'https://archive.org/download/lncvrt-games-archive/screenshots/berry-dash-godot-remake/home.png'
             }
             width={960}
             height={540}
@@ -56,7 +56,7 @@ export default function BerryDashGodotRemakeGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-godot-remake/settings.png'
+              'https://archive.org/download/lncvrt-games-archive/screenshots/berry-dash-godot-remake/settings.png'
             }
             width={960}
             height={540}
@@ -66,7 +66,7 @@ export default function BerryDashGodotRemakeGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-godot-remake/playing.png'
+              'https://archive.org/download/lncvrt-games-archive/screenshots/berry-dash-godot-remake/playing.png'
             }
             width={960}
             height={540}
@@ -78,13 +78,13 @@ export default function BerryDashGodotRemakeGameInfo () {
       <div className='downloads'>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/berry-dash-godot-remake/Berry-Dash-Godot-Remake-1.1.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/berry-dash-godot-remake/Berry-Dash-Godot-Remake-1.1.0-android.apk'
         >
           Android
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/berry-dash-godot-remake/Berry-Dash-Godot-Remake-1.1.0-ios.ipa'
+          href='https://archive.org/download/lncvrt-games-archive/berry-dash-godot-remake/Berry-Dash-Godot-Remake-1.1.0-ios.ipa'
         >
           iOS
         </Link>

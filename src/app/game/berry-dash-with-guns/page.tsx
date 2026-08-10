@@ -49,7 +49,7 @@ export default function BerryDashWithGunsGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-with-guns/playing.png'
+              'https://archive.org/download/lncvrt-games-archive/screenshots/berry-dash-with-guns/playing.png'
             }
             width={960}
             height={540}
@@ -59,7 +59,7 @@ export default function BerryDashWithGunsGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/berry-dash-with-guns/stats.png'
+              'https://archive.org/download/lncvrt-games-archive/screenshots/berry-dash-with-guns/stats.png'
             }
             width={960}
             height={540}
@@ -71,13 +71,13 @@ export default function BerryDashWithGunsGameInfo () {
       <div className='downloads'>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/berry-dash-with-guns/Berry-Dash-with-Guns-1.1-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/berry-dash-with-guns/Berry-Dash-with-Guns-1.1-android.apk'
         >
           Android
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/berry-dash-with-guns/Berry-Dash-with-Guns-1.1-ios.ipa'
+          href='https://archive.org/download/lncvrt-games-archive/berry-dash-with-guns/Berry-Dash-with-Guns-1.1-ios.ipa'
         >
           iOS
         </Link>

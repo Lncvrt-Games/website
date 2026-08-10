@@ -45,7 +45,7 @@ export default function GeometryRaysGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/geometry-rays/main-menu.png'
+              'https://archive.org/download/lncvrt-games-archive/screenshots/geometry-rays/main-menu.png'
             }
             width={960}
             height={540}
@@ -55,7 +55,7 @@ export default function GeometryRaysGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/geometry-rays/editor.png'
+              'https://archive.org/download/lncvrt-games-archive/screenshots/geometry-rays/editor.png'
             }
             width={960}
             height={540}
@@ -65,7 +65,7 @@ export default function GeometryRaysGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://games-r2.lncvrt.xyz/screenshots/geometry-rays/playing.png'
+              'https://archive.org/download/lncvrt-games-archive/screenshots/geometry-rays/playing.png'
             }
             width={960}
             height={540}

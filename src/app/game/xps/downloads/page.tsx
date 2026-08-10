@@ -29,79 +29,79 @@ export default function XPSGameDownloads () {
       <div className='downloads lg:max-w-[60vw] md:max-w-[80vw] flex-col'>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-2.2-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-2.2-1.0.0-android.apk'
         >
           Android: XPS 2.2
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-2.1-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-2.1-1.0.0-android.apk'
         >
           Android: XPS 2.1
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-2.0-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-2.0-1.0.0-android.apk'
         >
           Android: XPS 2.0
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.9-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-1.9-1.0.0-android.apk'
         >
           Android: XPS 1.9
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.8-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-1.8-1.0.0-android.apk'
         >
           Android: XPS 1.8
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.7-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-1.7-1.0.0-android.apk'
         >
           Android: XPS 1.7
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.6-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-1.6-1.0.0-android.apk'
         >
           Android: XPS 1.6
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.5-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-1.5-1.0.0-android.apk'
         >
           Android: XPS 1.5
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.4-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-1.4-1.0.0-android.apk'
         >
           Android: XPS 1.4
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.3-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-1.3-1.0.0-android.apk'
         >
           Android: XPS 1.3
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.2-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-1.2-1.0.0-android.apk'
         >
           Android: XPS 1.2
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.1-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-1.1-1.0.0-android.apk'
         >
           Android: XPS 1.1
         </Link>
         <Link
           draggable={false}
-          href='https://games-r2.lncvrt.xyz/xps/XPS-1.0-1.0.0-android.apk'
+          href='https://archive.org/download/lncvrt-games-archive/xps/XPS-1.0-1.0.0-android.apk'
         >
           Android: XPS 1.0
         </Link>

@@ -91,13 +91,13 @@ export default function DownloadPage () {
               <>
                 <Link
                   draggable={false}
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-x64.msi`}
+                  href={`https://archive.org/download/lncvrt-games-archive/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-x64.msi`}
                 >
                   Windows 64-bit (x64)
                 </Link>
                 <Link
                   draggable={false}
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-arm64.msi`}
+                  href={`https://archive.org/download/lncvrt-games-archive/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-arm64.msi`}
                 >
                   Windows ARM (arm64)
                 </Link>
@@ -107,13 +107,13 @@ export default function DownloadPage () {
               <>
                 <Link
                   draggable={false}
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-macos-arm64.dmg`}
+                  href={`https://archive.org/download/lncvrt-games-archive/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-macos-arm64.dmg`}
                 >
                   macOS Apple Silicon (M1, M2, etc.)
                 </Link>
                 <Link
                   draggable={false}
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-macos-x64.dmg`}
+                  href={`https://archive.org/download/lncvrt-games-archive/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-macos-x64.dmg`}
                 >
                   macOS Intel (x64)
                 </Link>
@@ -123,25 +123,25 @@ export default function DownloadPage () {
               <>
                 <Link
                   draggable={false}
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.deb`}
+                  href={`https://archive.org/download/lncvrt-games-archive/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.deb`}
                 >
                   Linux Debian-based (.deb, x64)
                 </Link>
                 <Link
                   draggable={false}
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.deb`}
+                  href={`https://archive.org/download/lncvrt-games-archive/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.deb`}
                 >
                   Linux Debian-based (.deb, arm64)
                 </Link>
                 <Link
                   draggable={false}
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.rpm`}
+                  href={`https://archive.org/download/lncvrt-games-archive/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.rpm`}
                 >
                   Linux Redhat-based (.rpm, x64)
                 </Link>
                 <Link
                   draggable={false}
-                  href={`https://games-r2.lncvrt.xyz/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.rpm`}
+                  href={`https://archive.org/download/lncvrt-games-archive/lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.rpm`}
                 >
                   Linux Redhat-based (.deb, arm64)
                 </Link>
