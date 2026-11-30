@@ -107,6 +107,15 @@ export default function Home () {
           />
           <span>Berry Dash with Guns Custom</span>
         </Link>
+        <Link draggable={false} href='/game/berry-dash-ultimate'>
+          <Image
+            src={'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/berry-dash-ultimate.png'}
+            width={64}
+            height={64}
+            alt=''
+          />
+          <span>Berry Dash Ultimate</span>
+        </Link>
         <Link draggable={false} href='/game/geometry-rays'>
           <Image
             src={'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/geometry-rays.png'}
