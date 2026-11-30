@@ -45,7 +45,7 @@ export default function BerryDashCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://archive.org/download/lncvrt-games-archive/screenshots/berry-dash-custom/home.png'
+              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=screenshots/berry-dash-custom/home.png'
             }
             width={960}
             height={540}
@@ -55,7 +55,7 @@ export default function BerryDashCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://archive.org/download/lncvrt-games-archive/screenshots/berry-dash-custom/mode-select.png'
+              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=screenshots/berry-dash-custom/mode-select.png'
             }
             width={960}
             height={540}
@@ -65,7 +65,7 @@ export default function BerryDashCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://archive.org/download/lncvrt-games-archive/screenshots/berry-dash-custom/playing.png'
+              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=screenshots/berry-dash-custom/playing.png'
             }
             width={960}
             height={540}
@@ -75,7 +75,7 @@ export default function BerryDashCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://archive.org/download/lncvrt-games-archive/screenshots/berry-dash-custom/custom.png'
+              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=screenshots/berry-dash-custom/custom.png'
             }
             width={960}
             height={540}
@@ -85,7 +85,7 @@ export default function BerryDashCustomGameInfo () {
         <SwiperSlide>
           <Image
             src={
-              'https://archive.org/download/lncvrt-games-archive/screenshots/berry-dash-custom/icons.png'
+              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=screenshots/berry-dash-custom/icons.png'
             }
             width={960}
             height={540}
@@ -97,13 +97,13 @@ export default function BerryDashCustomGameInfo () {
       <div className='downloads'>
         <Link
           draggable={false}
-          href='https://archive.org/download/lncvrt-games-archive/berry-dash-custom/Berry-Dash-Custom-1.1.1-android.apk'
+          href='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash-custom/Berry-Dash-Custom-1.1.1-android.apk'
         >
           Android
         </Link>
         <Link
           draggable={false}
-          href='https://archive.org/download/lncvrt-games-archive/berry-dash-custom/Berry-Dash-Custom-1.1.1-ios.ipa'
+          href='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash-custom/Berry-Dash-Custom-1.1.1-ios.ipa'
         >
           iOS
         </Link>

@@ -22,7 +22,7 @@ export default function Home () {
       <div className='games-grid'>
         <Link draggable={false} href='/game/berry-dash'>
           <Image
-            src={'https://archive.org/download/lncvrt-games-archive/icons/berry-dash.png'}
+            src={'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/berry-dash.png'}
             width={64}
             height={64}
             alt=''
@@ -31,7 +31,7 @@ export default function Home () {
         </Link>
         <Link draggable={false} href='/game/triangles'>
           <Image
-            src={'https://archive.org/download/lncvrt-games-archive/icons/triangles.png'}
+            src={'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/triangles.png'}
             width={64}
             height={64}
             alt=''
@@ -43,7 +43,7 @@ export default function Home () {
       <div className='games-grid'>
         <Link draggable={false} href='/game/berry-dash-lite'>
           <Image
-            src={'https://archive.org/download/lncvrt-games-archive/icons/berry-dash-lite.png'}
+            src={'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/berry-dash-lite.png'}
             width={64}
             height={64}
             alt=''
@@ -52,7 +52,7 @@ export default function Home () {
         </Link>
         <Link draggable={false} href='/game/berry-dash-with-guns'>
           <Image
-            src={'https://archive.org/download/lncvrt-games-archive/icons/berry-dash-with-guns.png'}
+            src={'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/berry-dash-with-guns.png'}
             width={64}
             height={64}
             alt=''
@@ -78,7 +78,7 @@ export default function Home () {
       <div className='games-grid'>
         <Link draggable={false} href='/game/berry-dash-custom'>
           <Image
-            src={'https://archive.org/download/lncvrt-games-archive/icons/berry-dash-custom.png'}
+            src={'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/berry-dash-custom.png'}
             width={64}
             height={64}
             alt=''
@@ -88,7 +88,7 @@ export default function Home () {
         <Link draggable={false} href='/game/berry-dash-godot-remake'>
           <Image
             src={
-              'https://archive.org/download/lncvrt-games-archive/icons/berry-dash-godot-remake.png'
+              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/berry-dash-godot-remake.png'
             }
             width={64}
             height={64}
@@ -99,7 +99,7 @@ export default function Home () {
         <Link draggable={false} href='/game/berry-dash-with-guns-custom'>
           <Image
             src={
-              'https://archive.org/download/lncvrt-games-archive/icons/berry-dash-with-guns-custom.png'
+              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/berry-dash-with-guns-custom.png'
             }
             width={64}
             height={64}
@@ -109,7 +109,7 @@ export default function Home () {
         </Link>
         <Link draggable={false} href='/game/geometry-rays'>
           <Image
-            src={'https://archive.org/download/lncvrt-games-archive/icons/geometry-rays.png'}
+            src={'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/geometry-rays.png'}
             width={64}
             height={64}
             alt=''
