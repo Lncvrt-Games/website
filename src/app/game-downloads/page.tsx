@@ -5,6 +5,7 @@ import { DiscordButton } from "../../components/DiscordButton";
 import { useEffect, useRef, useState } from "react";
 import axios from "axios";
 import Dropdown from "@/components/Dropdown";
+import Link from "next/link";
 
 interface Version {
   id: string;
@@ -61,13 +62,6 @@ export default function GameDownloadsPage() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, []);
 
-  const downloadFile = async (url: string) => {
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "";
-    a.click();
-  };
-
   const replaceName = (id: string) => {
     return id
       .replace("windows-x86", "Windows x86")
@@ -78,7 +72,7 @@ export default function GameDownloadsPage() {
       .replace("macos-universal", "MacOS Universal")
       .replace("linux-x86", "Linux x86")
       .replace("linux-x64", "Linux x64")
-      .replace("linux-ARM64", "Linux ARM64")
+      .replace("linux-arm64", "Linux ARM64")
       .replace("android", "Android")
       .replace("ios", "iOS");
   };
@@ -123,27 +117,17 @@ export default function GameDownloadsPage() {
               })
               .map((v) => (
                 <div key={v.game + "-" + v.id} className="sub-box">
-                  <p className="text-center text-sm sm:text-base">
-                    Downloads for {v.displayName}
-                  </p>
+                  <p className="text-center">Downloads for {v.displayName}</p>
                   <div className="flex flex-row flex-wrap gap-2 justify-center">
                     {Object.entries(v.downloads).map(([key, value]) => (
-                      <button
+                      <Link
                         draggable={false}
                         key={v.game + "-" + v.id + "-" + key}
-                        className="text-sm sm:text-base"
-                        onClick={async (e) => {
-                          const btn = e.currentTarget;
-                          btn.disabled = true;
-                          const result = await axios.get(
-                            `/api/launcher/download?downloadId=${value}&versionId=${v.id}`,
-                          );
-                          downloadFile(result.data.data.url);
-                          btn.disabled = false;
-                        }}
+                        className="button"
+                        href={`/api/launcher/download?downloadId=${value}&versionId=${v.id}&redirect=1`}
                       >
                         {replaceName(key)}
-                      </button>
+                      </Link>
                     ))}
                   </div>
                 </div>
