@@ -21,31 +21,10 @@ export default function GeometryRaysChatroom() {
 
   const refresh = async () => {
     const request = await axios.get(
-      "https://georays-proxy.lncvrt.xyz/data/chat.txt",
+      "https://games.lncvrt.xyz/api/geometry-rays/chatroom",
     );
-    const response = request.data as string;
 
-    setMessages(
-      response
-        .trim()
-        .split("\n")
-        .filter((item) => {
-          const [username, content] = item.split(": ");
-          return (
-            username &&
-            content &&
-            username.trim().length != 0 &&
-            content.trim().length != 0
-          );
-        })
-        .map((item) => {
-          const [username, content] = item.split(": ");
-          return {
-            username,
-            content,
-          };
-        }),
-    );
+    setMessages(request.data as Message[]);
   };
 
   useEffect(() => {
@@ -74,12 +53,6 @@ export default function GeometryRaysChatroom() {
       return () => window.removeEventListener("keydown", handleKeyDown);
     }
   }, [params]);
-
-  useEffect(() => {
-    if (messagesDiv.current) {
-      messagesDiv.current.scrollTop = messagesDiv.current.scrollHeight;
-    }
-  }, [messages]);
 
   return (
     <div className="box">
