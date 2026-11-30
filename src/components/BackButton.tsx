@@ -1,26 +1,26 @@
-import { faArrowLeft } from '@fortawesome/free-solid-svg-icons'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import Link from 'next/link'
-import { RefObject } from 'react'
+import { faArrowLeft } from "@fortawesome/free-solid-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import Link from "next/link";
+import { RefObject } from "react";
 
-export function BackButton ({
+export function BackButton({
   href,
   onClick,
   refLink,
-  refButton
+  refButton,
 }: {
-  href?: string
-  onClick?: () => void
-  refLink?: RefObject<HTMLAnchorElement | null>
-  refButton?: RefObject<HTMLButtonElement | null>
+  href?: string;
+  onClick?: () => void;
+  refLink?: RefObject<HTMLAnchorElement | null>;
+  refButton?: RefObject<HTMLButtonElement | null>;
 }) {
   return (
-    <div className='relative'>
+    <div className="relative">
       {href && (
         <Link
           draggable={false}
           href={href}
-          className='top-button absolute -top-4 -left-4'
+          className="top-button absolute -top-4 -left-4"
           ref={refLink}
         >
           <FontAwesomeIcon icon={faArrowLeft} />
@@ -30,12 +30,12 @@ export function BackButton ({
         <button
           draggable={false}
           onClick={onClick}
-          className='top-button absolute -top-4 -left-4'
+          className="top-button absolute -top-4 -left-4"
           ref={refButton}
         >
           <FontAwesomeIcon icon={faArrowLeft} />
         </button>
       )}
     </div>
-  )
+  );
 }

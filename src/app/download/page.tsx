@@ -1,93 +1,93 @@
-'use client'
+"use client";
 
-import Link from 'next/link'
-import { HomeButton } from '../../components/HomeButton'
-import { DiscordButton } from '../../components/DiscordButton'
-import { useEffect, useRef, useState } from 'react'
-import axios from 'axios'
-import { UAParser } from 'ua-parser-js'
-import Dropdown from '@/components/Dropdown'
+import Link from "next/link";
+import { HomeButton } from "../../components/HomeButton";
+import { DiscordButton } from "../../components/DiscordButton";
+import { useEffect, useRef, useState } from "react";
+import axios from "axios";
+import { UAParser } from "ua-parser-js";
+import Dropdown from "@/components/Dropdown";
 
-export default function DownloadPage () {
-  const [platform, setPlatform] = useState<string>('')
-  const [version, setVersion] = useState<string | number | null>(null)
-  const backButtonRef = useRef<HTMLAnchorElement>(null)
+export default function DownloadPage() {
+  const [platform, setPlatform] = useState<string>("");
+  const [version, setVersion] = useState<string | number | null>(null);
+  const backButtonRef = useRef<HTMLAnchorElement>(null);
 
   useEffect(() => {
-    document.title = 'Lncvrt Games - Download'
-    ;(async () => {
+    document.title = "Lncvrt Games - Download";
+    (async () => {
       try {
-        const result = await axios.get('/api/launcher/latest')
-        setVersion(result.data)
+        const result = await axios.get("/api/launcher/latest");
+        setVersion(result.data);
       } catch {
-        setVersion(-1)
+        setVersion(-1);
       }
-    })()
+    })();
 
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        backButtonRef.current?.click()
+      if (e.key === "Escape") {
+        backButtonRef.current?.click();
       }
-    }
+    };
 
-    window.addEventListener('keydown', handleKeyDown)
-    return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [])
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
 
   useEffect(() => {
-    const parser = new UAParser(navigator.userAgent)
-    const { os } = parser.getResult()
+    const parser = new UAParser(navigator.userAgent);
+    const { os } = parser.getResult();
 
     queueMicrotask(() => {
       switch (os.name) {
-        case 'Windows':
-          setPlatform('windows')
-          break
-        case 'macOS':
-          setPlatform('macos')
-          break
-        case 'Linux':
-          setPlatform('linux')
-          break
-        case 'iOS':
-          setPlatform('ios')
-          break
-        case 'Android':
-          setPlatform('android')
-          break
+        case "Windows":
+          setPlatform("windows");
+          break;
+        case "macOS":
+          setPlatform("macos");
+          break;
+        case "Linux":
+          setPlatform("linux");
+          break;
+        case "iOS":
+          setPlatform("ios");
+          break;
+        case "Android":
+          setPlatform("android");
+          break;
       }
-    })
-  }, [])
+    });
+  }, []);
 
   return (
-    <div className='box'>
+    <div className="box">
       <HomeButton refLink={backButtonRef} />
       <DiscordButton />
-      <p className='text-center text-4xl'>Downloads</p>
-      <p className='text-center text-[18px] mb-2'>
+      <p className="text-center text-4xl">Downloads</p>
+      <p className="text-center text-[18px] mb-2">
         The official downloads for Lncvrt Games Launcher
       </p>
-      <div className='flex justify-center'>
+      <div className="flex justify-center">
         <Dropdown
           value={platform}
           options={[
-            { label: 'Windows', value: 'windows' },
-            { label: 'macOS', value: 'macos' },
-            { label: 'Linux', value: 'linux' },
-            { label: 'Android', value: 'android' },
-            { label: 'iOS', value: 'ios' }
+            { label: "Windows", value: "windows" },
+            { label: "macOS", value: "macos" },
+            { label: "Linux", value: "linux" },
+            { label: "Android", value: "android" },
+            { label: "iOS", value: "ios" },
           ]}
-          onChange={val => setPlatform(String(val))}
+          onChange={(val) => setPlatform(String(val))}
         />
       </div>
-      {(platform == 'windows' || platform == 'macos' || platform == 'linux') &&
+      {(platform == "windows" || platform == "macos" || platform == "linux") &&
         (version === null || version === -1 ? (
-          <p className='mt-2 text-center'>
-            {version === null ? 'Loading' : 'Failed to get latest version'}
+          <p className="mt-2 text-center">
+            {version === null ? "Loading" : "Failed to get latest version"}
           </p>
         ) : (
-          <div className='downloads'>
-            {platform == 'windows' && (
+          <div className="downloads">
+            {platform == "windows" && (
               <>
                 <Link
                   draggable={false}
@@ -103,7 +103,7 @@ export default function DownloadPage () {
                 </Link>
               </>
             )}
-            {platform == 'macos' && (
+            {platform == "macos" && (
               <>
                 <Link
                   draggable={false}
@@ -119,7 +119,7 @@ export default function DownloadPage () {
                 </Link>
               </>
             )}
-            {platform == 'linux' && (
+            {platform == "linux" && (
               <>
                 <Link
                   draggable={false}
@@ -150,18 +150,18 @@ export default function DownloadPage () {
           </div>
         ))}
       {!(
-        platform == 'windows' ||
-        platform == 'macos' ||
-        platform == 'linux'
+        platform == "windows" ||
+        platform == "macos" ||
+        platform == "linux"
       ) && (
-        <p className='mt-2 text-center'>
-          Mobile releases can be found at the bottom of a games page here{' '}
-          <Link draggable={false} href='/'>
+        <p className="mt-2 text-center">
+          Mobile releases can be found at the bottom of a games page here{" "}
+          <Link draggable={false} href="/">
             here
           </Link>
           .
         </p>
       )}
     </div>
-  )
+  );
 }
