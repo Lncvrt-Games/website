@@ -42,6 +42,28 @@ export default function Home() {
           />
           <span>Triangles</span>
         </Link>
+        <Link draggable={false} href="/game/geometry-rays">
+          <Image
+            src={
+              "https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/geometry-rays.png"
+            }
+            width={64}
+            height={64}
+            alt=""
+          />
+          <span>Geometry Rays</span>
+        </Link>
+        <Link draggable={false} href="/game/geometry-rays-lncvrt-edition">
+          <Image
+            src={
+              "https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/geometry-rays.png"
+            }
+            width={64}
+            height={64}
+            alt=""
+          />
+          <span>Geometry Rays: Lncvrt Edition</span>
+        </Link>
       </div>
       <p className="text-center text-xl mt-2">Spinoffs</p>
       <div className="games-grid">
@@ -67,23 +89,6 @@ export default function Home() {
           />
           <span>Berry Dash with Guns</span>
         </Link>
-      </div>
-      <p className="text-center text-xl mt-2">GDPS&apos;s</p>
-      <div className="games-grid">
-        <Link draggable={false} href="/game/xps">
-          <Image
-            src={"https://cdn.lncvrt.xyz/xps/square.png"}
-            width={64}
-            height={64}
-            alt=""
-          />
-          <span>XPS</span>
-        </Link>
-      </div>
-      <p className="text-center text-xl mt-2">
-        Non-official but Verified games
-      </p>
-      <div className="games-grid">
         <Link draggable={false} href="/game/berry-dash-custom">
           <Image
             src={
@@ -128,16 +133,17 @@ export default function Home() {
           />
           <span>Berry Dash Ultimate</span>
         </Link>
-        <Link draggable={false} href="/game/geometry-rays">
+      </div>
+      <p className="text-center text-xl mt-2">GDPS&apos;s</p>
+      <div className="games-grid">
+        <Link draggable={false} href="/game/xps">
           <Image
-            src={
-              "https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/geometry-rays.png"
-            }
+            src={"https://cdn.lncvrt.xyz/xps/square.png"}
             width={64}
             height={64}
             alt=""
           />
-          <span>Geometry Rays</span>
+          <span>XPS</span>
         </Link>
       </div>
       <p className="text-2xl mt-4 mb-1 text-center">
