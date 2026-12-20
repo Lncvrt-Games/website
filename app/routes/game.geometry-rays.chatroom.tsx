@@ -22,7 +22,7 @@ export default function GeometryRaysChatroom () {
       'https://games.lncvrt.xyz/api/geometry-rays/chatroom'
     )
 
-    setMessages(request.data as Message[])
+    setMessages(request.data.data as Message[])
   }
 
   useEffect(() => {
