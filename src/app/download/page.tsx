@@ -8,20 +8,30 @@ import axios from 'axios'
 import { UAParser } from 'ua-parser-js'
 import Dropdown from '@/components/Dropdown'
 
+interface UpdateResponse {
+  version: string
+  notes: string
+  pub_date: string
+  platforms: Record<string, UpdatePlatform>
+}
+
+interface UpdatePlatform {
+  signature: string
+  url: string
+}
+
 export default function DownloadPage () {
   const [platform, setPlatform] = useState<string>('')
-  const [version, setVersion] = useState<string | number | null>(null)
+  const [versions, setVersions] = useState<UpdateResponse | null>(null)
   const backButtonRef = useRef<HTMLAnchorElement>(null)
 
   useEffect(() => {
     document.title = 'Lncvrt Games - Download'
     ;(async () => {
-      try {
-        const result = await axios.get('/api/launcher/latest')
-        setVersion(result.data)
-      } catch {
-        setVersion(-1)
-      }
+      const result = await axios.get(
+        'https://games.lncvrt.xyz/api/launcher/update'
+      )
+      setVersions(result.data)
     })()
 
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -59,6 +69,27 @@ export default function DownloadPage () {
     })
   }, [])
 
+  const downloadFromGithubAsset = async (url: string) => {
+    const res = await fetch(url, {
+      headers: { Accept: 'application/vnd.github+json' }
+    })
+    if (!res.ok) {
+      throw new Error(`GitHub asset request failed: ${res.status}`)
+    }
+
+    const { browser_download_url } = await res.json()
+    if (!browser_download_url) {
+      throw new Error('Missing browser_download_url')
+    }
+
+    const link = document.createElement('a')
+    link.href = browser_download_url
+    link.rel = 'noopener'
+    document.body.appendChild(link)
+    link.click()
+    link.remove()
+  }
+
   return (
     <div className='box'>
       <HomeButton refLink={backButtonRef} />
@@ -81,70 +112,100 @@ export default function DownloadPage () {
         />
       </div>
       {(platform == 'windows' || platform == 'macos' || platform == 'linux') &&
-        (version === null || version === -1 ? (
-          <p className='mt-2 text-center'>
-            {version === null ? 'Loading' : 'Failed to get latest version'}
-          </p>
+        (versions === null ? (
+          <p className='mt-2 text-center'>Loading</p>
         ) : (
           <div className='downloads'>
             {platform == 'windows' && (
               <>
-                <Link
+                <button
                   draggable={false}
-                  href={`https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-x64.msi`}
+                  onClick={() =>
+                    downloadFromGithubAsset(
+                      versions.platforms['windows-x86_64-msi']?.url
+                    )
+                  }
                 >
                   Windows 64-bit (x64)
-                </Link>
-                <Link
+                </button>
+                <button
                   draggable={false}
-                  href={`https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-win-arm64.msi`}
+                  onClick={() =>
+                    downloadFromGithubAsset(
+                      versions.platforms['windows-aarch64-msi']?.url
+                    )
+                  }
                 >
                   Windows ARM (arm64)
-                </Link>
+                </button>
               </>
             )}
             {platform == 'macos' && (
               <>
-                <Link
+                <button
                   draggable={false}
-                  href={`https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-macos-arm64.dmg`}
+                  onClick={() =>
+                    downloadFromGithubAsset(
+                      versions.platforms['darwin-aarch64-app']?.url
+                    )
+                  }
                 >
                   macOS Apple Silicon (M1, M2, etc.)
-                </Link>
-                <Link
+                </button>
+                <button
                   draggable={false}
-                  href={`https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-macos-x64.dmg`}
+                  onClick={() =>
+                    downloadFromGithubAsset(
+                      versions.platforms['darwin-x86_64-app']?.url
+                    )
+                  }
                 >
                   macOS Intel (x64)
-                </Link>
+                </button>
               </>
             )}
             {platform == 'linux' && (
               <>
-                <Link
+                <button
                   draggable={false}
-                  href={`https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.deb`}
+                  onClick={() =>
+                    downloadFromGithubAsset(
+                      versions.platforms['linux-x86_64-deb']?.url
+                    )
+                  }
                 >
                   Linux Debian-based (.deb, x64)
-                </Link>
-                <Link
+                </button>
+                <button
                   draggable={false}
-                  href={`https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.deb`}
+                  onClick={() =>
+                    downloadFromGithubAsset(
+                      versions.platforms['linux-aarch64-deb']?.url
+                    )
+                  }
                 >
                   Linux Debian-based (.deb, arm64)
-                </Link>
-                <Link
+                </button>
+                <button
                   draggable={false}
-                  href={`https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-x64.rpm`}
+                  onClick={() =>
+                    downloadFromGithubAsset(
+                      versions.platforms['linux-x86_64-rpm']?.url
+                    )
+                  }
                 >
                   Linux Redhat-based (.rpm, x64)
-                </Link>
-                <Link
+                </button>
+                <button
                   draggable={false}
-                  href={`https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=lncvrt-games-launcher-new/Lncvrt-Games-Launcher-${version}-linux-arm64.rpm`}
+                  onClick={() =>
+                    downloadFromGithubAsset(
+                      versions.platforms['linux-aarch64-rpm']?.url
+                    )
+                  }
                 >
                   Linux Redhat-based (.deb, arm64)
-                </Link>
+                </button>
               </>
             )}
           </div>
