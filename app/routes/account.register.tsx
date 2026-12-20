@@ -79,12 +79,15 @@ export default function AccountRegisterPage () {
                   }
 
                   try {
-                    const result = await axios.post('/api/account/register', {
-                      token,
-                      username,
-                      email,
-                      password
-                    })
+                    const result = await axios.post(
+                      'https://games.lncvrt.xyz/api/account/register',
+                      {
+                        token,
+                        username,
+                        email,
+                        password
+                      }
+                    )
                     if (result.data.success) {
                       navigate('/account/login')
                     } else {

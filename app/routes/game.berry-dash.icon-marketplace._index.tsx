@@ -21,7 +21,9 @@ export default function BerryDashIconMarketplace () {
 
   async function Refresh () {
     try {
-      const request = await axios.get('/api/berrydash/icon-marketplace')
+      const request = await axios.get(
+        'https://games.lncvrt.xyz/api/berrydash/icon-marketplace'
+      )
       setResponse(request.data.success ? request.data.data : -1)
     } catch {
       setResponse(-1)
@@ -65,7 +67,7 @@ export default function BerryDashIconMarketplace () {
               <div className='bg-(--col7) rounded-md w-fit h-fit p-2 mx-auto'>
                 <img
                   src={
-                    '/api/berrydash/icon-marketplace/icon?id=' +
+                    'https://games.lncvrt.xyz/api/berrydash/icon-marketplace/icon?id=' +
                     icon.id +
                     '&raw=true'
                   }

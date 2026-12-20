@@ -92,7 +92,9 @@ function BerryDashLeaderboardsSuspence () {
     setGettingEntries(true)
     try {
       if (selected == 3 || selected == 4) {
-        const result = await axios.get('/api/berrydash/account?username=')
+        const result = await axios.get(
+          'https://games.lncvrt.xyz/api/berrydash/account?username='
+        )
         if (result.data.success) {
           let accounts = result.data.data as Account[]
 
@@ -117,7 +119,7 @@ function BerryDashLeaderboardsSuspence () {
         }
       } else {
         const result = await axios.get(
-          '/api/berrydash/leaderboard/' +
+          'https://games.lncvrt.xyz/api/berrydash/leaderboard/' +
             (selected == 0
               ? 'score'
               : selected == 1
@@ -222,7 +224,7 @@ function BerryDashLeaderboardsSuspence () {
                     <img
                       src={
                         !item.customIcon
-                          ? `/api/berrydash/render-icon?icon=${
+                          ? `https://games.lncvrt.xyz/api/berrydash/render-icon?icon=${
                               item.icon == 1
                                 ? GetIconForUser(item.id)
                                 : item.icon
@@ -233,7 +235,7 @@ function BerryDashLeaderboardsSuspence () {
                             }&overlayR=${item.overlayColor[0]}&overlayG=${
                               item.overlayColor[1]
                             }&overlayB=${item.overlayColor[2]}`
-                          : `/api/berrydash/icon-marketplace/icon?id=${item.customIcon}&raw=true`
+                          : `https://games.lncvrt.xyz/api/berrydash/icon-marketplace/icon?id=${item.customIcon}&raw=true`
                       }
                       className='pointer-events-none scale-x-[-1]'
                       width={48}

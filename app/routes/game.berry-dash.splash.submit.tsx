@@ -64,7 +64,7 @@ export default function BerryDashSubmitSplash () {
 
                 try {
                   const result = await axios.post(
-                    '/api/berrydash/splash-text',
+                    'https://games.lncvrt.xyz/api/berrydash/splash-text',
                     {
                       token,
                       content: text

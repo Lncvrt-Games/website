@@ -51,7 +51,7 @@ export default function AccountChangePasswordPage () {
 
             try {
               const result = await axios.post(
-                '/api/account/change-password',
+                'https://games.lncvrt.xyz/api/account/change-password',
                 {
                   newPassword
                 },

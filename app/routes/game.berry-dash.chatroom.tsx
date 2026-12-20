@@ -55,7 +55,7 @@ export default function BerryDashChatroom () {
       setTimeout(() => setToken(token), 0)
     }
 
-    const socket = new WebSocket('/api/ws')
+    const socket = new WebSocket('https://games.lncvrt.xyz/api/ws')
 
     socket.onopen = () => {
       setConnected(true)
@@ -161,7 +161,7 @@ export default function BerryDashChatroom () {
                   <img
                     src={
                       !item.customIcon
-                        ? `/api/berrydash/render-icon?icon=${
+                        ? `https://games.lncvrt.xyz/api/berrydash/render-icon?icon=${
                             item.icon == 1
                               ? GetIconForUser(item.userId)
                               : item.icon
@@ -172,7 +172,7 @@ export default function BerryDashChatroom () {
                           }&overlayR=${item.overlayColor[0]}&overlayG=${
                             item.overlayColor[1]
                           }&overlayB=${item.overlayColor[2]}`
-                        : '/api/berrydash/icon-marketplace/icon?id=' +
+                        : 'https://games.lncvrt.xyz/api/berrydash/icon-marketplace/icon?id=' +
                           item.customIcon +
                           '&raw=true'
                     }

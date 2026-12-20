@@ -10,7 +10,9 @@ export default function BerryDashSplash () {
 
   async function Refresh () {
     try {
-      const request = await axios.get('/api/berrydash/splash-text')
+      const request = await axios.get(
+        'https://games.lncvrt.xyz/api/berrydash/splash-text'
+      )
       setResponse(request.data)
     } catch {
       setResponse(-1)

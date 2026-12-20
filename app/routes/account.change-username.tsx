@@ -45,7 +45,7 @@ export default function AccountChangeUsernamePage () {
 
             try {
               const result = await axios.post(
-                '/api/account/change-username',
+                'https://games.lncvrt.xyz/api/account/change-username',
                 {
                   newUsername
                 },

@@ -65,7 +65,7 @@ export default function AccountForgotPasswordPage () {
 
                 try {
                   const result = await axios.post(
-                    '/api/account/forgot-password',
+                    'https://games.lncvrt.xyz/api/account/forgot-password',
                     {
                       token,
                       email: email

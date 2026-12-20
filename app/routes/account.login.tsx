@@ -56,10 +56,13 @@ function AccountLoginForm ({ redirect }: { redirect: string | null }) {
               e.preventDefault()
 
               try {
-                const result = await axios.post('/api/account/login', {
-                  username,
-                  password
-                })
+                const result = await axios.post(
+                  'https://games.lncvrt.xyz/api/account/login',
+                  {
+                    username,
+                    password
+                  }
+                )
                 if (result.data.success) {
                   if (result.data.data.session)
                     setCookie('accountToken', result.data.data.session)

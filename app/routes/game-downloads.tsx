@@ -43,7 +43,9 @@ export default function GameDownloadsPage () {
     document.title = 'Lncvrt Games - Game Downloads'
     ;(async () => {
       try {
-        const result = await axios.get('/api/launcher/versions')
+        const result = await axios.get(
+          'https://games.lncvrt.xyz/api/launcher/versions'
+        )
         setVersionManifest(result.data)
       } catch {
         setVersionManifest(-1)
@@ -122,7 +124,7 @@ export default function GameDownloadsPage () {
                         draggable={false}
                         key={v.game + '-' + v.id + '-' + key}
                         className='button'
-                        to={`/api/launcher/download?downloadId=${value}&versionId=${v.id}&redirect=1`}
+                        to={`https://games.lncvrt.xyz/api/launcher/download?downloadId=${value}&versionId=${v.id}&redirect=1`}
                       >
                         {replaceName(key)}
                       </Link>

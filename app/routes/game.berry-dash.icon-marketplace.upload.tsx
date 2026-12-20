@@ -86,7 +86,7 @@ export default function BerryDashSubmitIcon () {
 
                   try {
                     const result = await axios.post(
-                      '/api/berrydash/icon-marketplace/upload',
+                      'https://games.lncvrt.xyz/api/berrydash/icon-marketplace/upload',
                       {
                         token,
                         fileContent: base64Data,

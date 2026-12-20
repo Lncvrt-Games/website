@@ -71,7 +71,7 @@ function AccountResetPasswordForm ({ codeParam }: { codeParam: string }) {
 
                 try {
                   const result = await axios.post(
-                    '/api/account/reset-password',
+                    'https://games.lncvrt.xyz/api/account/reset-password',
                     {
                       token,
                       code: codeParam,

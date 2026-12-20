@@ -65,7 +65,7 @@ export default function AccountForgotUsernamePage () {
 
                 try {
                   const result = await axios.post(
-                    '/api/account/forgot-username',
+                    'https://games.lncvrt.xyz/api/account/forgot-username',
                     {
                       token,
                       email: email

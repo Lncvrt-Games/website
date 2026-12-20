@@ -35,9 +35,12 @@ export default function CaptchaCodePage () {
           onSuccess={async token => {
             setResult(0)
             try {
-              const result = await axios.post('/api/get-verify-code', {
-                token
-              })
+              const result = await axios.post(
+                'https://games.lncvrt.xyz/api/get-verify-code',
+                {
+                  token
+                }
+              )
               if (result.data.success) {
                 setCode(result.data.data)
                 setResult(2)
