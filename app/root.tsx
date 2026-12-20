@@ -12,7 +12,7 @@ import type { Route } from './+types/root'
 import '@fontsource-variable/lexend'
 import '@fontsource-variable/roboto'
 import '~/styles/globals.css'
-import { Suspense } from 'react'
+import { Suspense, useEffect, useState } from 'react'
 
 export const links: Route.LinksFunction = () => [
   {
@@ -24,8 +24,11 @@ export const links: Route.LinksFunction = () => [
 
 function DocumentBody ({ children }: { children: React.ReactNode }) {
   const [params] = useSearchParams()
-  const isLauncher = Boolean(params.get('launcher'))
-  const themeClass = (params.get('theme') ?? 'blue') + '-theme'
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => setMounted(true), [])
+
+  const isLauncher = mounted && Boolean(params.get('launcher'))
+  const themeClass = ((mounted && params.get('theme')) || 'blue') + '-theme'
 
   return (
     <html
