@@ -138,6 +138,20 @@ export default function Home () {
           <span>Berry Dash Ultimate</span>
         </Link>
       </div>
+      <p className='text-center text-xl mt-2'>Katch Studios</p>
+      <div className='games-grid'>
+        <Link draggable={false} to='/game/katchfoundry'>
+          <img
+            src={
+              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/katchfoundry.png'
+            }
+            width={64}
+            height={64}
+            alt=''
+          />
+          <span>KatchFoundry</span>
+        </Link>
+      </div>
       <p className='text-center text-xl mt-2'>GDPS&apos;s</p>
       <div className='games-grid'>
         <Link draggable={false} to='/game/xps'>
