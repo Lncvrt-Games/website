@@ -34,13 +34,13 @@ export default function BerryDashUltimateGameInfo () {
       <div className='downloads'>
         <Link
           draggable={false}
-          to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash-ultimate/Berry-Dash-Ultimate-1.5.0-android.apk'
+          to='https://github.com/Berry-Dash/bdu-source/releases/download/1.6.0/berry-dash-ultimate_android.apk'
         >
           Android
         </Link>
         <Link
           draggable={false}
-          to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash-ultimate/Berry-Dash-Ultimate-1.5.0-ios.ipa'
+          to='https://github.com/Berry-Dash/bdu-source/releases/download/1.6.0/berry-dash-ultimate_ios.ipa'
         >
           iOS
         </Link>
