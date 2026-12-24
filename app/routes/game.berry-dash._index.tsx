@@ -133,13 +133,13 @@ export default function BerryDashGameInfo () {
       <div className='downloads'>
         <Link
           draggable={false}
-          to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash/Berry-Dash-26.1-android.apk'
+          to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash/Berry-Dash-26.2-android.apk'
         >
           Android
         </Link>
         <Link
           draggable={false}
-          to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash/Berry-Dash-26.1-ios.ipa'
+          to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash/Berry-Dash-26.2-ios.ipa'
         >
           iOS
         </Link>
