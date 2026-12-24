@@ -69,12 +69,14 @@ export default function BerryDashWithGunsGameInfo () {
         <Link
           draggable={false}
           to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash-with-guns/Berry-Dash-with-Guns-1.1-android.apk'
+          target='_blank'
         >
           Android
         </Link>
         <Link
           draggable={false}
           to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash-with-guns/Berry-Dash-with-Guns-1.1-ios.ipa'
+          target='_blank'
         >
           iOS
         </Link>

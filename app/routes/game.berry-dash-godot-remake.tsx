@@ -76,12 +76,14 @@ export default function BerryDashGodotRemakeGameInfo () {
         <Link
           draggable={false}
           to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash-godot-remake/Berry-Dash-Godot-Remake-1.1.0-android.apk'
+          target='_blank'
         >
           Android
         </Link>
         <Link
           draggable={false}
           to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash-godot-remake/Berry-Dash-Godot-Remake-1.1.0-ios.ipa'
+          target='_blank'
         >
           iOS
         </Link>

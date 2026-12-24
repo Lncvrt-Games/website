@@ -70,12 +70,14 @@ export default function BerryDashLiteGameInfo () {
         <Link
           draggable={false}
           to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash-lite/Berry-Dash-Lite-1.1-android.apk'
+          target='_blank'
         >
           Android
         </Link>
         <Link
           draggable={false}
           to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=berry-dash-lite/Berry-Dash-Lite-1.1-ios.ipa'
+          target='_blank'
         >
           iOS
         </Link>

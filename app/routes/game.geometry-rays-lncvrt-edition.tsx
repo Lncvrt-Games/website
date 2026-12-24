@@ -43,12 +43,14 @@ export default function GeometryRaysGameInfo () {
         <Link
           draggable={false}
           to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=geometry-rays-lncvrt-edition/Geometry-Rays-Lncvrt-Edition-1.0.0-beta4-android.apk'
+          target='_blank'
         >
           Android
         </Link>
         <Link
           draggable={false}
           to='https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=geometry-rays-lncvrt-edition/Geometry-Rays-Lncvrt-Edition-1.0.0-beta4-ios.ipa'
+          target='_blank'
         >
           iOS
         </Link>
