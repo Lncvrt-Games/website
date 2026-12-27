@@ -69,7 +69,7 @@ export default function Home () {
           <span>Geometry Rays: Lncvrt Edition</span>
         </Link>
       </div>
-      <p className='text-center text-xl mt-2'>Spinoffs</p>
+      <p className='text-center text-xl mt-2'>Berry Dash Spinoffs</p>
       <div className='games-grid'>
         <Link draggable={false} to='/game/berry-dash-lite'>
           <img
@@ -156,7 +156,9 @@ export default function Home () {
       <div className='games-grid'>
         <Link draggable={false} to='/game/xps'>
           <img
-            src={'https://cdn.lncvrt.xyz/xps/square.png'}
+            src={
+              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadId=983'
+            }
             width={64}
             height={64}
             alt=''
