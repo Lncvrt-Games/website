@@ -60,7 +60,7 @@ export default function Home () {
         <Link draggable={false} to='/game/geometry-rays-lncvrt-edition'>
           <img
             src={
-              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/geometry-rays.png'
+              'https://games.lncvrt.xyz/api/launcher/download?redirect=1&downloadPath=icons/geometry-rays-lncvrt-edition.png'
             }
             width={64}
             height={64}
